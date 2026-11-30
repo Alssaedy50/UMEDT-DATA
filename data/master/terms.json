@@ -2608,5 +2608,1105 @@
     "definitionAr": "لم يعش أو يوجد إلا لفترة قصيرة.",
     "exampleEn": "The young child asked many questions.",
     "exampleAr": "طرح الطفل الصغير أسئلة كثيرة."
+  },
+  {
+    "id": "term-ability",
+    "term": "ability",
+    "pronunciation": "/əˈbɪləti/",
+    "translation": "قدرة؛ مهارة",
+    "definitionEn": "The power or skill to do something.",
+    "definitionAr": "القوة أو المهارة اللازمة للقيام بشيء.",
+    "exampleEn": "She has the ability to learn quickly.",
+    "exampleAr": "لديها القدرة على التعلم بسرعة."
+  },
+  {
+    "id": "term-able",
+    "term": "able",
+    "pronunciation": "/ˈeɪbəl/",
+    "translation": "قادر؛ متمكن",
+    "definitionEn": "Having the skill, power, or opportunity to do something.",
+    "definitionAr": "يمتلك المهارة أو القوة أو الفرصة للقيام بشيء.",
+    "exampleEn": "Will you be able to come tomorrow?",
+    "exampleAr": "هل ستكون قادراً على الحضور غداً؟"
+  },
+  {
+    "id": "term-access",
+    "term": "access",
+    "pronunciation": "/ˈækses/",
+    "translation": "وصول؛ إمكانية الدخول",
+    "definitionEn": "The right or ability to enter, use, or reach something.",
+    "definitionAr": "الحق أو القدرة على الدخول إلى شيء أو استخدامه أو الوصول إليه.",
+    "exampleEn": "Students have access to the online library.",
+    "exampleAr": "لدى الطلاب إمكانية الوصول إلى المكتبة الإلكترونية."
+  },
+  {
+    "id": "term-accident",
+    "term": "accident",
+    "pronunciation": "/ˈæksɪdənt/",
+    "translation": "حادث؛ صدفة",
+    "definitionEn": "An unexpected event that causes damage or injury.",
+    "definitionAr": "حدث غير متوقع يسبب ضرراً أو إصابة.",
+    "exampleEn": "He was injured in a road accident.",
+    "exampleAr": "أصيب في حادث مروري."
+  },
+  {
+    "id": "term-according",
+    "term": "according",
+    "pronunciation": "/əˈkɔːrdɪŋ/",
+    "translation": "وفقاً؛ بحسب",
+    "definitionEn": "Used to show that information comes from a particular source or rule.",
+    "definitionAr": "تُستخدم لبيان أن المعلومة مستمدة من مصدر أو قاعدة معينة.",
+    "exampleEn": "According to the report, the results improved.",
+    "exampleAr": "وفقاً للتقرير، تحسنت النتائج."
+  },
+  {
+    "id": "term-achieve",
+    "term": "achieve",
+    "pronunciation": "/əˈtʃiːv/",
+    "translation": "يحقق؛ ينجز",
+    "definitionEn": "To succeed in reaching a goal through effort.",
+    "definitionAr": "ينجح في بلوغ هدف من خلال الجهد.",
+    "exampleEn": "Hard work helps you achieve your goals.",
+    "exampleAr": "يساعدك العمل الجاد على تحقيق أهدافك."
+  },
+  {
+    "id": "term-active",
+    "term": "active",
+    "pronunciation": "/ˈæktɪv/",
+    "translation": "نشط؛ فعّال",
+    "definitionEn": "Doing things or being involved in an activity.",
+    "definitionAr": "يقوم بأشياء أو يشارك في نشاط.",
+    "exampleEn": "Regular exercise keeps the body active.",
+    "exampleAr": "تحافظ التمارين المنتظمة على نشاط الجسم."
+  },
+  {
+    "id": "term-activity",
+    "term": "activity",
+    "pronunciation": "/ækˈtɪvəti/",
+    "translation": "نشاط؛ فعالية",
+    "definitionEn": "Something that a person or group does.",
+    "definitionAr": "شيء يقوم به شخص أو مجموعة.",
+    "exampleEn": "Reading is a useful learning activity.",
+    "exampleAr": "القراءة نشاط تعليمي مفيد."
+  },
+  {
+    "id": "term-actual",
+    "term": "actual",
+    "pronunciation": "/ˈæktʃuəl/",
+    "translation": "فعلي؛ حقيقي",
+    "definitionEn": "Existing in fact, not only imagined or expected.",
+    "definitionAr": "موجود في الواقع وليس مجرد شيء متخيل أو متوقع.",
+    "exampleEn": "The actual cost was lower than expected.",
+    "exampleAr": "كانت التكلفة الفعلية أقل من المتوقع."
+  },
+  {
+    "id": "term-adult",
+    "term": "adult",
+    "pronunciation": "/əˈdʌlt/",
+    "translation": "بالغ؛ راشد",
+    "definitionEn": "A person who has reached the age of maturity.",
+    "definitionAr": "شخص بلغ سن الرشد.",
+    "exampleEn": "The medicine is intended for adults.",
+    "exampleAr": "هذا الدواء مخصص للبالغين."
+  },
+  {
+    "id": "term-advance",
+    "term": "advance",
+    "pronunciation": "/ədˈvæns/",
+    "translation": "تقدم؛ يتقدم؛ مقدماً",
+    "definitionEn": "Progress or movement forward; or to move ahead.",
+    "definitionAr": "تقدم أو حركة إلى الأمام؛ أو يتحرك إلى الأمام.",
+    "exampleEn": "Medical science continues to advance.",
+    "exampleAr": "يواصل العلم الطبي التقدم."
+  },
+  {
+    "id": "term-advantage",
+    "term": "advantage",
+    "pronunciation": "/ədˈvæntɪdʒ/",
+    "translation": "ميزة؛ أفضلية",
+    "definitionEn": "A condition that makes success easier or gives someone a better position.",
+    "definitionAr": "ظرف يجعل النجاح أسهل أو يمنح شخصاً وضعاً أفضل.",
+    "exampleEn": "Speaking two languages is an advantage.",
+    "exampleAr": "التحدث بلغتين ميزة."
+  },
+  {
+    "id": "term-affair",
+    "term": "affair",
+    "pronunciation": "/əˈfer/",
+    "translation": "شأن؛ أمر؛ علاقة",
+    "definitionEn": "An event, situation, or matter of interest.",
+    "definitionAr": "حدث أو حالة أو مسألة ذات أهمية.",
+    "exampleEn": "The meeting is a private affair.",
+    "exampleAr": "الاجتماع شأن خاص."
+  },
+  {
+    "id": "term-affect",
+    "term": "affect",
+    "pronunciation": "/əˈfekt/",
+    "translation": "يؤثر في",
+    "definitionEn": "To produce a change in someone or something.",
+    "definitionAr": "يُحدث تغييراً في شخص أو شيء.",
+    "exampleEn": "Lack of sleep can affect concentration.",
+    "exampleAr": "يمكن أن يؤثر نقص النوم في التركيز."
+  },
+  {
+    "id": "term-afraid",
+    "term": "afraid",
+    "pronunciation": "/əˈfreɪd/",
+    "translation": "خائف؛ قلق",
+    "definitionEn": "Feeling fear or worry about something.",
+    "definitionAr": "يشعر بالخوف أو القلق من شيء.",
+    "exampleEn": "The child was afraid of the dark.",
+    "exampleAr": "كان الطفل خائفاً من الظلام."
+  },
+  {
+    "id": "term-agreement",
+    "term": "agreement",
+    "pronunciation": "/əˈɡriːmənt/",
+    "translation": "اتفاق؛ موافقة",
+    "definitionEn": "A decision or arrangement accepted by two or more people.",
+    "definitionAr": "قرار أو ترتيب يقبله شخصان أو أكثر.",
+    "exampleEn": "They reached an agreement yesterday.",
+    "exampleAr": "توصلوا إلى اتفاق أمس."
+  },
+  {
+    "id": "term-ahead",
+    "term": "ahead",
+    "pronunciation": "/əˈhed/",
+    "translation": "أمام؛ إلى الأمام؛ مسبقاً",
+    "definitionEn": "In front or further forward in position, time, or progress.",
+    "definitionAr": "في المقدمة أو أبعد إلى الأمام من حيث الموقع أو الزمن أو التقدم.",
+    "exampleEn": "There is a long road ahead.",
+    "exampleAr": "هناك طريق طويل أمامنا."
+  },
+  {
+    "id": "term-although",
+    "term": "although",
+    "pronunciation": "/ɔːlˈðoʊ/",
+    "translation": "على الرغم من أن",
+    "definitionEn": "Used to introduce a fact that contrasts with another fact.",
+    "definitionAr": "تُستخدم لتقديم حقيقة تتعارض مع حقيقة أخرى.",
+    "exampleEn": "Although it was late, he continued studying.",
+    "exampleAr": "على الرغم من تأخر الوقت، واصل الدراسة."
+  },
+  {
+    "id": "term-analysis",
+    "term": "analysis",
+    "pronunciation": "/əˈnæləsɪs/",
+    "translation": "تحليل؛ دراسة تفصيلية",
+    "definitionEn": "A careful examination of something to understand its parts or meaning.",
+    "definitionAr": "فحص دقيق لشيء لفهم أجزائه أو معناه.",
+    "exampleEn": "The analysis revealed an important pattern.",
+    "exampleAr": "كشف التحليل عن نمط مهم."
+  },
+  {
+    "id": "term-ancient",
+    "term": "ancient",
+    "pronunciation": "/ˈeɪnʃənt/",
+    "translation": "قديم؛ عتيق",
+    "definitionEn": "Belonging to a very distant period in history.",
+    "definitionAr": "ينتمي إلى فترة بعيدة جداً من التاريخ.",
+    "exampleEn": "They visited an ancient city.",
+    "exampleAr": "زاروا مدينة قديمة."
+  },
+  {
+    "id": "term-animal",
+    "term": "animal",
+    "pronunciation": "/ˈænɪməl/",
+    "translation": "حيوان",
+    "definitionEn": "A living creature that can move and respond to its environment.",
+    "definitionAr": "كائن حي يستطيع الحركة والاستجابة لبيئته.",
+    "exampleEn": "The animal needs food and water.",
+    "exampleAr": "يحتاج الحيوان إلى الطعام والماء."
+  },
+  {
+    "id": "term-announce",
+    "term": "announce",
+    "pronunciation": "/əˈnaʊns/",
+    "translation": "يعلن؛ يصرح",
+    "definitionEn": "To make information known publicly or officially.",
+    "definitionAr": "يجعل معلومة معروفة للجمهور أو بصورة رسمية.",
+    "exampleEn": "The university will announce the results tomorrow.",
+    "exampleAr": "ستعلن الجامعة النتائج غداً."
+  },
+  {
+    "id": "term-annual",
+    "term": "annual",
+    "pronunciation": "/ˈænjuəl/",
+    "translation": "سنوي؛ كل سنة",
+    "definitionEn": "Happening once every year.",
+    "definitionAr": "يحدث مرة واحدة كل سنة.",
+    "exampleEn": "The school holds an annual meeting.",
+    "exampleAr": "تعقد المدرسة اجتماعاً سنوياً."
+  },
+  {
+    "id": "term-another",
+    "term": "another",
+    "pronunciation": "/əˈnʌðər/",
+    "translation": "آخر؛ واحد إضافي",
+    "definitionEn": "One more person or thing of the same type.",
+    "definitionAr": "شخص أو شيء إضافي من النوع نفسه.",
+    "exampleEn": "Could I have another cup of tea?",
+    "exampleAr": "هل يمكنني الحصول على كوب آخر من الشاي؟"
+  },
+  {
+    "id": "term-appearance",
+    "term": "appearance",
+    "pronunciation": "/əˈpɪrəns/",
+    "translation": "مظهر؛ ظهور",
+    "definitionEn": "The way someone or something looks, or the act of becoming visible.",
+    "definitionAr": "الطريقة التي يبدو بها شخص أو شيء، أو فعل الظهور.",
+    "exampleEn": "The building has a modern appearance.",
+    "exampleAr": "للمبنى مظهر حديث."
+  },
+  {
+    "id": "term-apply",
+    "term": "apply",
+    "pronunciation": "/əˈplaɪ/",
+    "translation": "يطبق؛ يتقدم بطلب",
+    "definitionEn": "To use a rule or method, or formally ask for something.",
+    "definitionAr": "يستخدم قاعدة أو طريقة، أو يطلب شيئاً بصورة رسمية.",
+    "exampleEn": "You can apply for the course online.",
+    "exampleAr": "يمكنك التقدم للدورة عبر الإنترنت."
+  },
+  {
+    "id": "term-approach",
+    "term": "approach",
+    "pronunciation": "/əˈproʊtʃ/",
+    "translation": "يقترب؛ نهج؛ طريقة",
+    "definitionEn": "To move nearer to something, or a way of dealing with a problem.",
+    "definitionAr": "يتحرك نحو شيء، أو طريقة للتعامل مع مشكلة.",
+    "exampleEn": "We need a different approach to this task.",
+    "exampleAr": "نحتاج إلى نهج مختلف لهذه المهمة."
+  },
+  {
+    "id": "term-appropriate",
+    "term": "appropriate",
+    "pronunciation": "/əˈproʊpriət/",
+    "translation": "مناسب؛ ملائم",
+    "definitionEn": "Suitable or right for a particular situation.",
+    "definitionAr": "ملائم أو صحيح لحالة معينة.",
+    "exampleEn": "Wear appropriate clothing for the weather.",
+    "exampleAr": "ارتدِ ملابس مناسبة للطقس."
+  },
+  {
+    "id": "term-argue",
+    "term": "argue",
+    "pronunciation": "/ˈɑːrɡjuː/",
+    "translation": "يجادل؛ يتناقش",
+    "definitionEn": "To give reasons for or against something, often in disagreement.",
+    "definitionAr": "يقدم أسباباً مؤيدة لشيء أو معارضة له، غالباً مع وجود خلاف.",
+    "exampleEn": "They argue about small details.",
+    "exampleAr": "يتجادلون حول تفاصيل صغيرة."
+  },
+  {
+    "id": "term-argument",
+    "term": "argument",
+    "pronunciation": "/ˈɑːrɡjumənt/",
+    "translation": "حجة؛ جدال",
+    "definitionEn": "A set of reasons supporting an idea, or a disagreement between people.",
+    "definitionAr": "مجموعة أسباب تدعم فكرة، أو خلاف بين أشخاص.",
+    "exampleEn": "Her argument was clear and logical.",
+    "exampleAr": "كانت حجتها واضحة ومنطقية."
+  },
+  {
+    "id": "term-arm",
+    "term": "arm",
+    "pronunciation": "/ɑːrm/",
+    "translation": "ذراع؛ يسلح",
+    "definitionEn": "The part of the body from the shoulder to the hand.",
+    "definitionAr": "جزء الجسم الممتد من الكتف إلى اليد.",
+    "exampleEn": "He injured his right arm.",
+    "exampleAr": "أصاب ذراعه اليمنى."
+  },
+  {
+    "id": "term-army",
+    "term": "army",
+    "pronunciation": "/ˈɑːrmi/",
+    "translation": "جيش",
+    "definitionEn": "A country's organized military land force.",
+    "definitionAr": "القوة العسكرية البرية المنظمة لدولة ما.",
+    "exampleEn": "The army helped during the emergency.",
+    "exampleAr": "ساعد الجيش أثناء حالة الطوارئ."
+  },
+  {
+    "id": "term-arrange",
+    "term": "arrange",
+    "pronunciation": "/əˈreɪndʒ/",
+    "translation": "يرتب؛ ينظم",
+    "definitionEn": "To put things in order or plan something.",
+    "definitionAr": "يضع الأشياء في ترتيب أو يخطط لشيء.",
+    "exampleEn": "We arranged a meeting for Monday.",
+    "exampleAr": "رتبنا اجتماعاً ليوم الاثنين."
+  },
+  {
+    "id": "term-arrangement",
+    "term": "arrangement",
+    "pronunciation": "/əˈreɪndʒmənt/",
+    "translation": "ترتيب؛ اتفاق",
+    "definitionEn": "The way things are organized, or a plan agreed upon.",
+    "definitionAr": "طريقة تنظيم الأشياء، أو خطة تم الاتفاق عليها.",
+    "exampleEn": "The travel arrangements are complete.",
+    "exampleAr": "اكتملت ترتيبات السفر."
+  },
+  {
+    "id": "term-arrive",
+    "term": "arrive",
+    "pronunciation": "/əˈraɪv/",
+    "translation": "يصل",
+    "definitionEn": "To reach a place, especially at the end of a journey.",
+    "definitionAr": "يبلغ مكاناً، خاصة في نهاية رحلة.",
+    "exampleEn": "The train will arrive at noon.",
+    "exampleAr": "سيصل القطار عند الظهر."
+  },
+  {
+    "id": "term-article",
+    "term": "article",
+    "pronunciation": "/ˈɑːrtɪkəl/",
+    "translation": "مقال؛ مادة؛ أداة تعريف",
+    "definitionEn": "A piece of writing; a separate item; or a word such as a, an, or the.",
+    "definitionAr": "نص مكتوب؛ أو عنصر منفصل؛ أو كلمة مثل a وan وthe.",
+    "exampleEn": "I read an article about education.",
+    "exampleAr": "قرأت مقالاً عن التعليم."
+  },
+  {
+    "id": "term-artist",
+    "term": "artist",
+    "pronunciation": "/ˈɑːrtɪst/",
+    "translation": "فنان؛ رسام",
+    "definitionEn": "A person who creates works of art, such as paintings or music.",
+    "definitionAr": "شخص يبدع أعمالاً فنية مثل اللوحات أو الموسيقى.",
+    "exampleEn": "The artist painted a beautiful landscape.",
+    "exampleAr": "رسم الفنان منظراً طبيعياً جميلاً."
+  },
+  {
+    "id": "term-asleep",
+    "term": "asleep",
+    "pronunciation": "/əˈsliːp/",
+    "translation": "نائم",
+    "definitionEn": "In the state of sleeping.",
+    "definitionAr": "في حالة النوم.",
+    "exampleEn": "The baby is asleep.",
+    "exampleAr": "الطفل نائم."
+  },
+  {
+    "id": "term-aspect",
+    "term": "aspect",
+    "pronunciation": "/ˈæspekt/",
+    "translation": "جانب؛ ناحية",
+    "definitionEn": "One particular part or feature of something.",
+    "definitionAr": "جزء أو سمة معينة من شيء.",
+    "exampleEn": "We discussed every aspect of the problem.",
+    "exampleAr": "ناقشنا كل جانب من جوانب المشكلة."
+  },
+  {
+    "id": "term-assume",
+    "term": "assume",
+    "pronunciation": "/əˈsuːm/",
+    "translation": "يفترض؛ يتولى",
+    "definitionEn": "To think something is true without having proof, or take responsibility for a role.",
+    "definitionAr": "يعتقد أن شيئاً صحيح دون دليل، أو يتولى مسؤولية دور.",
+    "exampleEn": "Do not assume that everyone agrees.",
+    "exampleAr": "لا تفترض أن الجميع موافقون."
+  },
+  {
+    "id": "term-attack",
+    "term": "attack",
+    "pronunciation": "/əˈtæk/",
+    "translation": "هجوم؛ يهاجم",
+    "definitionEn": "An act of trying to hurt or defeat someone or something.",
+    "definitionAr": "فعل يهدف إلى إيذاء شخص أو شيء أو هزيمته.",
+    "exampleEn": "The body can attack harmful microorganisms.",
+    "exampleAr": "يمكن للجسم مهاجمة الكائنات الدقيقة الضارة."
+  },
+  {
+    "id": "term-attempt",
+    "term": "attempt",
+    "pronunciation": "/əˈtempt/",
+    "translation": "محاولة؛ يحاول",
+    "definitionEn": "An effort to do something difficult or achieve a goal.",
+    "definitionAr": "جهد للقيام بشيء صعب أو تحقيق هدف.",
+    "exampleEn": "She made an attempt to solve the problem.",
+    "exampleAr": "حاولت حل المشكلة."
+  },
+  {
+    "id": "term-attention",
+    "term": "attention",
+    "pronunciation": "/əˈtenʃən/",
+    "translation": "انتباه؛ اهتمام",
+    "definitionEn": "The act of carefully listening to, watching, or thinking about something.",
+    "definitionAr": "فعل الإصغاء أو المشاهدة أو التفكير في شيء بعناية.",
+    "exampleEn": "Please pay attention to the instructions.",
+    "exampleAr": "يرجى الانتباه إلى التعليمات."
+  },
+  {
+    "id": "term-attitude",
+    "term": "attitude",
+    "pronunciation": "/ˈætɪtuːd/",
+    "translation": "موقف؛ توجه؛ سلوك",
+    "definitionEn": "A way of thinking or feeling about someone or something.",
+    "definitionAr": "طريقة التفكير أو الشعور تجاه شخص أو شيء.",
+    "exampleEn": "A positive attitude can support learning.",
+    "exampleAr": "يمكن للموقف الإيجابي أن يدعم التعلم."
+  },
+  {
+    "id": "term-audience",
+    "term": "audience",
+    "pronunciation": "/ˈɔːdiəns/",
+    "translation": "جمهور؛ مستمعون",
+    "definitionEn": "A group of people watching or listening to a performance or speech.",
+    "definitionAr": "مجموعة من الأشخاص يشاهدون عرضاً أو يستمعون إلى خطاب.",
+    "exampleEn": "The audience applauded the speaker.",
+    "exampleAr": "صفق الجمهور للمتحدث."
+  },
+  {
+    "id": "term-author",
+    "term": "author",
+    "pronunciation": "/ˈɔːθər/",
+    "translation": "مؤلف؛ كاتب",
+    "definitionEn": "A person who writes a book, article, or other text.",
+    "definitionAr": "شخص يكتب كتاباً أو مقالاً أو نصاً آخر.",
+    "exampleEn": "The author published her first book.",
+    "exampleAr": "نشرت المؤلفة كتابها الأول."
+  },
+  {
+    "id": "term-available",
+    "term": "available",
+    "pronunciation": "/əˈveɪləbəl/",
+    "translation": "متاح؛ متوفر",
+    "definitionEn": "Able to be used, obtained, or reached.",
+    "definitionAr": "يمكن استخدامه أو الحصول عليه أو الوصول إليه.",
+    "exampleEn": "The information is available online.",
+    "exampleAr": "المعلومات متاحة عبر الإنترنت."
+  },
+  {
+    "id": "term-average",
+    "term": "average",
+    "pronunciation": "/ˈævərɪdʒ/",
+    "translation": "متوسط؛ معدل",
+    "definitionEn": "The usual or typical amount, found by adding values and dividing by their number.",
+    "definitionAr": "المقدار المعتاد أو النموذجي، ويُحسب بجمع القيم ثم قسمتها على عددها.",
+    "exampleEn": "The average score was eighty percent.",
+    "exampleAr": "كان متوسط الدرجات ثمانين بالمئة."
+  },
+  {
+    "id": "term-avoid",
+    "term": "avoid",
+    "pronunciation": "/əˈvɔɪd/",
+    "translation": "يتجنب؛ يتفادى",
+    "definitionEn": "To keep away from something or prevent it from happening.",
+    "definitionAr": "يبتعد عن شيء أو يمنع حدوثه.",
+    "exampleEn": "Avoid eating too much sugar.",
+    "exampleAr": "تجنب تناول الكثير من السكر."
+  },
+  {
+    "id": "term-award",
+    "term": "award",
+    "pronunciation": "/əˈwɔːrd/",
+    "translation": "جائزة؛ يمنح",
+    "definitionEn": "A prize given for achievement; or to give such a prize.",
+    "definitionAr": "جائزة تُمنح تقديراً للإنجاز؛ أو يمنح جائزة.",
+    "exampleEn": "She received an award for her research.",
+    "exampleAr": "حصلت على جائزة عن بحثها."
+  },
+  {
+    "id": "term-aware",
+    "term": "aware",
+    "pronunciation": "/əˈwer/",
+    "translation": "مدرك؛ واعٍ",
+    "definitionEn": "Knowing or understanding that something exists or is happening.",
+    "definitionAr": "يعرف أو يفهم أن شيئاً موجود أو يحدث.",
+    "exampleEn": "Are you aware of the new rule?",
+    "exampleAr": "هل أنت على علم بالقاعدة الجديدة؟"
+  },
+  {
+    "id": "term-background",
+    "term": "background",
+    "pronunciation": "/ˈbækɡraʊnd/",
+    "translation": "خلفية؛ خلفية شخصية",
+    "definitionEn": "The area behind the main subject, or a person's experience and history.",
+    "definitionAr": "المنطقة خلف الموضوع الرئيسي، أو خبرات الشخص وتاريخه.",
+    "exampleEn": "She has a background in biology.",
+    "exampleAr": "لديها خلفية في علم الأحياء."
+  },
+  {
+    "id": "term-balance",
+    "term": "balance",
+    "pronunciation": "/ˈbæləns/",
+    "translation": "توازن؛ يوازن",
+    "definitionEn": "A state in which different parts remain equal or stable.",
+    "definitionAr": "حالة تبقى فيها الأجزاء المختلفة متساوية أو مستقرة.",
+    "exampleEn": "A healthy diet requires balance.",
+    "exampleAr": "يتطلب النظام الغذائي الصحي توازناً."
+  },
+  {
+    "id": "term-basic",
+    "term": "basic",
+    "pronunciation": "/ˈbeɪsɪk/",
+    "translation": "أساسي؛ أولي",
+    "definitionEn": "Forming the main or necessary part of something.",
+    "definitionAr": "يشكل الجزء الرئيسي أو الضروري من شيء.",
+    "exampleEn": "Students must understand the basic principles.",
+    "exampleAr": "يجب على الطلاب فهم المبادئ الأساسية."
+  },
+  {
+    "id": "term-battle",
+    "term": "battle",
+    "pronunciation": "/ˈbætəl/",
+    "translation": "معركة؛ صراع",
+    "definitionEn": "A fight between opposing forces, or a difficult struggle.",
+    "definitionAr": "قتال بين قوى متعارضة، أو صراع صعب.",
+    "exampleEn": "The country faced a difficult battle.",
+    "exampleAr": "واجهت البلاد معركة صعبة."
+  },
+  {
+    "id": "term-beautiful",
+    "term": "beautiful",
+    "pronunciation": "/ˈbjuːtɪfəl/",
+    "translation": "جميل؛ رائع",
+    "definitionEn": "Pleasant to look at, hear, or experience.",
+    "definitionAr": "ممتع للنظر أو السماع أو التجربة.",
+    "exampleEn": "The garden looks beautiful in spring.",
+    "exampleAr": "تبدو الحديقة جميلة في الربيع."
+  },
+  {
+    "id": "term-behavior",
+    "term": "behavior",
+    "pronunciation": "/bɪˈheɪvjər/",
+    "translation": "سلوك؛ تصرف",
+    "definitionEn": "The way a person or animal acts in a particular situation.",
+    "definitionAr": "الطريقة التي يتصرف بها شخص أو حيوان في موقف معين.",
+    "exampleEn": "Good sleep can improve behavior and attention.",
+    "exampleAr": "يمكن للنوم الجيد تحسين السلوك والانتباه."
+  },
+  {
+    "id": "term-belong",
+    "term": "belong",
+    "pronunciation": "/bɪˈlɔːŋ/",
+    "translation": "ينتمي؛ يخص",
+    "definitionEn": "To be owned by someone or be a member of a group.",
+    "definitionAr": "يكون مملوكاً لشخص أو عضواً في مجموعة.",
+    "exampleEn": "These books belong to the library.",
+    "exampleAr": "هذه الكتب تخص المكتبة."
+  },
+  {
+    "id": "term-benefit",
+    "term": "benefit",
+    "pronunciation": "/ˈbenɪfɪt/",
+    "translation": "فائدة؛ يستفيد",
+    "definitionEn": "An advantage or helpful result; or to receive an advantage.",
+    "definitionAr": "ميزة أو نتيجة نافعة؛ أو يحصل على فائدة.",
+    "exampleEn": "Regular exercise has many health benefits.",
+    "exampleAr": "للتمارين المنتظمة فوائد صحية كثيرة."
+  },
+  {
+    "id": "term-blood",
+    "term": "blood",
+    "pronunciation": "/blʌd/",
+    "translation": "دم",
+    "definitionEn": "The red fluid that circulates through the body and carries oxygen and nutrients.",
+    "definitionAr": "السائل الأحمر الذي يدور في الجسم وينقل الأكسجين والمواد الغذائية.",
+    "exampleEn": "Blood carries oxygen to the tissues.",
+    "exampleAr": "ينقل الدم الأكسجين إلى الأنسجة."
+  },
+  {
+    "id": "term-board",
+    "term": "board",
+    "pronunciation": "/bɔːrd/",
+    "translation": "لوح؛ مجلس؛ لوحة",
+    "definitionEn": "A flat piece of material, or a group that manages an organization.",
+    "definitionAr": "قطعة مسطحة من مادة، أو مجموعة تدير مؤسسة.",
+    "exampleEn": "Write the answer on the board.",
+    "exampleAr": "اكتب الإجابة على اللوح."
+  },
+  {
+    "id": "term-body",
+    "term": "body",
+    "pronunciation": "/ˈbɑːdi/",
+    "translation": "جسم؛ هيئة",
+    "definitionEn": "The physical structure of a person or animal.",
+    "definitionAr": "البنية الجسدية للإنسان أو الحيوان.",
+    "exampleEn": "The human body contains many organs.",
+    "exampleAr": "يحتوي جسم الإنسان على أعضاء كثيرة."
+  },
+  {
+    "id": "term-brain",
+    "term": "brain",
+    "pronunciation": "/breɪn/",
+    "translation": "دماغ؛ عقل",
+    "definitionEn": "The organ inside the head that controls thought, movement, and many body functions.",
+    "definitionAr": "العضو داخل الرأس الذي يتحكم في التفكير والحركة ووظائف جسدية كثيرة.",
+    "exampleEn": "The brain processes information from the senses.",
+    "exampleAr": "يعالج الدماغ المعلومات القادمة من الحواس."
+  },
+  {
+    "id": "term-break",
+    "term": "break",
+    "pronunciation": "/breɪk/",
+    "translation": "يكسر؛ استراحة؛ ينقطع",
+    "definitionEn": "To separate into pieces, interrupt something, or take a short rest.",
+    "definitionAr": "يفصل إلى قطع، أو يوقف شيئاً، أو يأخذ راحة قصيرة.",
+    "exampleEn": "Let's take a short break.",
+    "exampleAr": "لنأخذ استراحة قصيرة."
+  },
+  {
+    "id": "term-bright",
+    "term": "bright",
+    "pronunciation": "/braɪt/",
+    "translation": "ساطع؛ ذكي؛ مشرق",
+    "definitionEn": "Giving out much light, or showing intelligence.",
+    "definitionAr": "يصدر ضوءاً قوياً، أو يدل على الذكاء.",
+    "exampleEn": "The room is bright and comfortable.",
+    "exampleAr": "الغرفة مضيئة ومريحة."
+  },
+  {
+    "id": "term-burn",
+    "term": "burn",
+    "pronunciation": "/bɜːrn/",
+    "translation": "يحترق؛ يحرق؛ حرق",
+    "definitionEn": "To be damaged by fire or heat, or to produce heat and light.",
+    "definitionAr": "يتضرر بالنار أو الحرارة، أو ينتج حرارة وضوءاً.",
+    "exampleEn": "Hot water can burn the skin.",
+    "exampleAr": "يمكن للماء الساخن أن يحرق الجلد."
+  },
+  {
+    "id": "term-button",
+    "term": "button",
+    "pronunciation": "/ˈbʌtən/",
+    "translation": "زر؛ كبسة",
+    "definitionEn": "A small device that is pressed to operate something, or a fastener on clothing.",
+    "definitionAr": "أداة صغيرة تُضغط لتشغيل شيء، أو وسيلة إغلاق في الملابس.",
+    "exampleEn": "Press the button to continue.",
+    "exampleAr": "اضغط الزر للمتابعة."
+  },
+  {
+    "id": "term-camera",
+    "term": "camera",
+    "pronunciation": "/ˈkæmərə/",
+    "translation": "كاميرا؛ آلة تصوير",
+    "definitionEn": "A device used to take photographs or record video.",
+    "definitionAr": "جهاز يُستخدم لالتقاط الصور أو تسجيل الفيديو.",
+    "exampleEn": "The camera records high-quality video.",
+    "exampleAr": "تسجل الكاميرا فيديو عالي الجودة."
+  },
+  {
+    "id": "term-capital",
+    "term": "capital",
+    "pronunciation": "/ˈkæpɪtəl/",
+    "translation": "عاصمة؛ رأس مال؛ حرف كبير",
+    "definitionEn": "The main city of a country, money used in business, or an uppercase letter.",
+    "definitionAr": "المدينة الرئيسية لدولة، أو المال المستخدم في الأعمال، أو حرف كبير.",
+    "exampleEn": "Sana'a is the capital of Yemen.",
+    "exampleAr": "صنعاء هي عاصمة اليمن."
+  },
+  {
+    "id": "term-career",
+    "term": "career",
+    "pronunciation": "/kəˈrɪr/",
+    "translation": "مهنة؛ مسار مهني",
+    "definitionEn": "The work or profession someone follows over a period of time.",
+    "definitionAr": "العمل أو المهنة التي يمارسها الشخص خلال فترة من الزمن.",
+    "exampleEn": "She wants a career in medicine.",
+    "exampleAr": "تريد مساراً مهنياً في الطب."
+  },
+  {
+    "id": "term-careful",
+    "term": "careful",
+    "pronunciation": "/ˈkerfəl/",
+    "translation": "حذر؛ متأنٍ",
+    "definitionEn": "Giving attention to avoid mistakes, danger, or damage.",
+    "definitionAr": "ينتبه لتجنب الأخطاء أو الخطر أو الضرر.",
+    "exampleEn": "Be careful when handling glass.",
+    "exampleAr": "كن حذراً عند التعامل مع الزجاج."
+  },
+  {
+    "id": "term-cause",
+    "term": "cause",
+    "pronunciation": "/kɔːz/",
+    "translation": "سبب؛ يسبب",
+    "definitionEn": "A person or thing that makes something happen; or to make it happen.",
+    "definitionAr": "شخص أو شيء يجعل أمراً يحدث؛ أو يتسبب في حدوثه.",
+    "exampleEn": "Smoking can cause serious health problems.",
+    "exampleAr": "يمكن أن يسبب التدخين مشكلات صحية خطيرة."
+  },
+  {
+    "id": "term-central",
+    "term": "central",
+    "pronunciation": "/ˈsentrəl/",
+    "translation": "مركزي؛ رئيسي",
+    "definitionEn": "Located in the middle or most important part of something.",
+    "definitionAr": "يقع في الوسط أو في الجزء الأكثر أهمية من شيء.",
+    "exampleEn": "The heart is central to blood circulation.",
+    "exampleAr": "القلب عنصر محوري في الدورة الدموية."
+  },
+  {
+    "id": "term-certain",
+    "term": "certain",
+    "pronunciation": "/ˈsɜːrtən/",
+    "translation": "معين؛ متأكد؛ مؤكد",
+    "definitionEn": "Known to be true, or particular but not named.",
+    "definitionAr": "معروف أنه صحيح، أو محدد دون ذكر اسمه.",
+    "exampleEn": "I am certain about the answer.",
+    "exampleAr": "أنا متأكد من الإجابة."
+  },
+  {
+    "id": "term-chance",
+    "term": "chance",
+    "pronunciation": "/tʃæns/",
+    "translation": "فرصة؛ احتمال؛ صدفة",
+    "definitionEn": "A possibility that something may happen, or an opportunity.",
+    "definitionAr": "احتمال حدوث شيء، أو فرصة متاحة.",
+    "exampleEn": "There is a good chance of success.",
+    "exampleAr": "هناك فرصة جيدة للنجاح."
+  },
+  {
+    "id": "term-character",
+    "term": "character",
+    "pronunciation": "/ˈkærəktər/",
+    "translation": "شخصية؛ صفة؛ حرف",
+    "definitionEn": "The qualities of a person, a person in a story, or a written symbol.",
+    "definitionAr": "صفات الشخص، أو شخصية في قصة، أو رمز مكتوب.",
+    "exampleEn": "Honesty is an important character trait.",
+    "exampleAr": "الصدق سمة مهمة في الشخصية."
+  },
+  {
+    "id": "term-charge",
+    "term": "charge",
+    "pronunciation": "/tʃɑːrdʒ/",
+    "translation": "رسوم؛ يشحن؛ يتهم",
+    "definitionEn": "A price for a service, or to supply electricity, or formally accuse someone.",
+    "definitionAr": "ثمن خدمة، أو يزود بالكهرباء، أو يوجه اتهاماً رسمياً لشخص.",
+    "exampleEn": "Please charge your phone before leaving.",
+    "exampleAr": "يرجى شحن هاتفك قبل المغادرة."
+  },
+  {
+    "id": "term-check",
+    "term": "check",
+    "pronunciation": "/tʃek/",
+    "translation": "يفحص؛ يتحقق؛ علامة",
+    "definitionEn": "To examine something to make sure it is correct or safe.",
+    "definitionAr": "يفحص شيئاً للتأكد من صحته أو سلامته.",
+    "exampleEn": "Check your answers before submitting.",
+    "exampleAr": "تحقق من إجاباتك قبل التسليم."
+  },
+  {
+    "id": "term-choice",
+    "term": "choice",
+    "pronunciation": "/tʃɔɪs/",
+    "translation": "اختيار؛ خيار",
+    "definitionEn": "The act or possibility of selecting between alternatives.",
+    "definitionAr": "فعل أو إمكانية الانتقاء بين بدائل.",
+    "exampleEn": "You have a choice between two courses.",
+    "exampleAr": "لديك خيار بين دورتين."
+  },
+  {
+    "id": "term-church",
+    "term": "church",
+    "pronunciation": "/tʃɜːrtʃ/",
+    "translation": "كنيسة",
+    "definitionEn": "A building used for Christian religious services.",
+    "definitionAr": "مبنى تُقام فيه الشعائر الدينية المسيحية.",
+    "exampleEn": "The old church is near the river.",
+    "exampleAr": "تقع الكنيسة القديمة بالقرب من النهر."
+  },
+  {
+    "id": "term-citizen",
+    "term": "citizen",
+    "pronunciation": "/ˈsɪtɪzən/",
+    "translation": "مواطن",
+    "definitionEn": "A person who legally belongs to a particular country.",
+    "definitionAr": "شخص ينتمي قانونياً إلى دولة معينة.",
+    "exampleEn": "Every citizen has rights and responsibilities.",
+    "exampleAr": "لكل مواطن حقوق ومسؤوليات."
+  },
+  {
+    "id": "term-civil",
+    "term": "civil",
+    "pronunciation": "/ˈsɪvəl/",
+    "translation": "مدني؛ متعلق بالمواطنين",
+    "definitionEn": "Related to ordinary people or to the duties and rights of citizens.",
+    "definitionAr": "مرتبط بالناس العاديين أو بواجبات المواطنين وحقوقهم.",
+    "exampleEn": "The country needs civil services.",
+    "exampleAr": "تحتاج البلاد إلى خدمات مدنية."
+  },
+  {
+    "id": "term-claim",
+    "term": "claim",
+    "pronunciation": "/kleɪm/",
+    "translation": "يدعي؛ مطالبة؛ يطالب",
+    "definitionEn": "To say that something is true, or a statement that something is owed.",
+    "definitionAr": "يقول إن شيئاً صحيح، أو تصريح بأن شيئاً مستحق.",
+    "exampleEn": "He claims that the information is accurate.",
+    "exampleAr": "يدعي أن المعلومات دقيقة."
+  },
+  {
+    "id": "term-clearly",
+    "term": "clearly",
+    "pronunciation": "/ˈklɪrli/",
+    "translation": "بوضوح؛ جلياً",
+    "definitionEn": "In a way that is easy to understand, hear, or see.",
+    "definitionAr": "بطريقة يسهل فهمها أو سماعها أو رؤيتها.",
+    "exampleEn": "Please speak clearly.",
+    "exampleAr": "يرجى التحدث بوضوح."
+  },
+  {
+    "id": "term-community",
+    "term": "community",
+    "pronunciation": "/kəˈmjuːnəti/",
+    "translation": "مجتمع؛ جماعة",
+    "definitionEn": "A group of people living in the same area or sharing interests.",
+    "definitionAr": "مجموعة أشخاص يعيشون في المنطقة نفسها أو يتشاركون اهتمامات.",
+    "exampleEn": "The community organized a health campaign.",
+    "exampleAr": "نظم المجتمع حملة صحية."
+  },
+  {
+    "id": "term-compare",
+    "term": "compare",
+    "pronunciation": "/kəmˈper/",
+    "translation": "يقارن؛ يوازن",
+    "definitionEn": "To examine two or more things to find similarities and differences.",
+    "definitionAr": "يفحص شيئين أو أكثر لمعرفة أوجه التشابه والاختلاف.",
+    "exampleEn": "Compare the two results.",
+    "exampleAr": "قارن بين النتيجتين."
+  },
+  {
+    "id": "term-complete",
+    "term": "complete",
+    "pronunciation": "/kəmˈpliːt/",
+    "translation": "كامل؛ يكمل؛ يتم",
+    "definitionEn": "Having all necessary parts, or to finish something.",
+    "definitionAr": "يحتوي على جميع الأجزاء الضرورية، أو ينهي شيئاً.",
+    "exampleEn": "Please complete the form.",
+    "exampleAr": "يرجى إكمال النموذج."
+  },
+  {
+    "id": "term-condition",
+    "term": "condition",
+    "pronunciation": "/kənˈdɪʃən/",
+    "translation": "حالة؛ شرط؛ مرض",
+    "definitionEn": "The state something is in, a requirement, or a medical problem.",
+    "definitionAr": "الحالة التي يكون عليها شيء، أو متطلب، أو مشكلة طبية.",
+    "exampleEn": "The patient is in stable condition.",
+    "exampleAr": "حالة المريض مستقرة."
+  },
+  {
+    "id": "term-consider",
+    "term": "consider",
+    "pronunciation": "/kənˈsɪdər/",
+    "translation": "يفكر في؛ يعتبر",
+    "definitionEn": "To think carefully about something or regard it in a particular way.",
+    "definitionAr": "يفكر في شيء بعناية أو ينظر إليه بطريقة معينة.",
+    "exampleEn": "Please consider all the options.",
+    "exampleAr": "يرجى التفكير في جميع الخيارات."
+  },
+  {
+    "id": "term-control",
+    "term": "control",
+    "pronunciation": "/kənˈtroʊl/",
+    "translation": "تحكم؛ يسيطر؛ يضبط",
+    "definitionEn": "The power to direct or manage something; or to regulate it.",
+    "definitionAr": "القدرة على توجيه شيء أو إدارته؛ أو تنظيمه.",
+    "exampleEn": "The brain helps control body movements.",
+    "exampleAr": "يساعد الدماغ على التحكم في حركات الجسم."
+  },
+  {
+    "id": "term-cost",
+    "term": "cost",
+    "pronunciation": "/kɔːst/",
+    "translation": "تكلفة؛ يكلف",
+    "definitionEn": "The amount of money needed to buy or do something.",
+    "definitionAr": "مقدار المال اللازم لشراء شيء أو القيام به.",
+    "exampleEn": "The cost of transport has increased.",
+    "exampleAr": "زادت تكلفة النقل."
+  },
+  {
+    "id": "term-culture",
+    "term": "culture",
+    "pronunciation": "/ˈkʌltʃər/",
+    "translation": "ثقافة؛ حضارة",
+    "definitionEn": "The beliefs, customs, arts, and way of life of a group.",
+    "definitionAr": "المعتقدات والعادات والفنون وأسلوب حياة مجموعة من الناس.",
+    "exampleEn": "Language is an important part of culture.",
+    "exampleAr": "اللغة جزء مهم من الثقافة."
+  },
+  {
+    "id": "term-current",
+    "term": "current",
+    "pronunciation": "/ˈkɜːrənt/",
+    "translation": "حالي؛ تيار",
+    "definitionEn": "Happening or existing now; or a flow of water or electricity.",
+    "definitionAr": "يحدث أو يوجد الآن؛ أو تدفق الماء أو الكهرباء.",
+    "exampleEn": "Please check the current information.",
+    "exampleAr": "يرجى التحقق من المعلومات الحالية."
+  },
+  {
+    "id": "term-customer",
+    "term": "customer",
+    "pronunciation": "/ˈkʌstəmər/",
+    "translation": "زبون؛ عميل",
+    "definitionEn": "A person who buys goods or services from a business.",
+    "definitionAr": "شخص يشتري السلع أو الخدمات من مؤسسة.",
+    "exampleEn": "The shop treats every customer politely.",
+    "exampleAr": "يتعامل المتجر مع كل زبون بأدب."
+  },
+  {
+    "id": "term-data",
+    "term": "data",
+    "pronunciation": "/ˈdeɪtə/",
+    "translation": "بيانات؛ معطيات",
+    "definitionEn": "Facts or information collected for reference or analysis.",
+    "definitionAr": "حقائق أو معلومات تُجمع للرجوع إليها أو تحليلها.",
+    "exampleEn": "The data were collected from several sources.",
+    "exampleAr": "جُمعت البيانات من عدة مصادر."
+  },
+  {
+    "id": "term-decision",
+    "term": "decision",
+    "pronunciation": "/dɪˈsɪʒən/",
+    "translation": "قرار؛ حسم",
+    "definitionEn": "A choice made after thinking about different possibilities.",
+    "definitionAr": "اختيار يُتخذ بعد التفكير في احتمالات مختلفة.",
+    "exampleEn": "It was a difficult decision.",
+    "exampleAr": "كان قراراً صعباً."
+  },
+  {
+    "id": "term-development",
+    "term": "development",
+    "pronunciation": "/dɪˈveləpmənt/",
+    "translation": "تطور؛ تنمية؛ تطوير",
+    "definitionEn": "The process of growing, improving, or changing.",
+    "definitionAr": "عملية النمو أو التحسن أو التغير.",
+    "exampleEn": "Education supports personal development.",
+    "exampleAr": "يدعم التعليم التطور الشخصي."
+  },
+  {
+    "id": "term-difficult",
+    "term": "difficult",
+    "pronunciation": "/ˈdɪfɪkəlt/",
+    "translation": "صعب؛ عسير",
+    "definitionEn": "Needing effort or skill to do, understand, or solve.",
+    "definitionAr": "يتطلب جهداً أو مهارة للقيام به أو فهمه أو حله.",
+    "exampleEn": "The final question was difficult.",
+    "exampleAr": "كان السؤال الأخير صعباً."
+  },
+  {
+    "id": "term-direction",
+    "term": "direction",
+    "pronunciation": "/dəˈrekʃən/",
+    "translation": "اتجاه؛ تعليمات",
+    "definitionEn": "The way toward a place, or instructions about what to do.",
+    "definitionAr": "الطريق نحو مكان، أو تعليمات حول ما يجب فعله.",
+    "exampleEn": "Follow the directions on the map.",
+    "exampleAr": "اتبع الاتجاهات الموضحة على الخريطة."
+  },
+  {
+    "id": "term-discover",
+    "term": "discover",
+    "pronunciation": "/dɪˈskʌvər/",
+    "translation": "يكتشف؛ يعثر على",
+    "definitionEn": "To find something for the first time or learn something unexpected.",
+    "definitionAr": "يعثر على شيء لأول مرة أو يتعلم شيئاً غير متوقع.",
+    "exampleEn": "Scientists discover new facts through research.",
+    "exampleAr": "يكتشف العلماء حقائق جديدة من خلال البحث."
+  },
+  {
+    "id": "term-education",
+    "term": "education",
+    "pronunciation": "/ˌedʒuˈkeɪʃən/",
+    "translation": "تعليم؛ تربية",
+    "definitionEn": "The process of teaching and learning, especially in schools and universities.",
+    "definitionAr": "عملية التعليم والتعلم، خاصة في المدارس والجامعات.",
+    "exampleEn": "Education can improve opportunities.",
+    "exampleAr": "يمكن للتعليم تحسين الفرص."
+  },
+  {
+    "id": "term-effect",
+    "term": "effect",
+    "pronunciation": "/ɪˈfekt/",
+    "translation": "تأثير؛ نتيجة",
+    "definitionEn": "A change or result caused by an action or event.",
+    "definitionAr": "تغير أو نتيجة يسببها فعل أو حدث.",
+    "exampleEn": "The medicine had a positive effect.",
+    "exampleAr": "كان للدواء تأثير إيجابي."
+  },
+  {
+    "id": "term-environment",
+    "term": "environment",
+    "pronunciation": "/ɪnˈvaɪrənmənt/",
+    "translation": "بيئة؛ محيط",
+    "definitionEn": "The natural or social conditions in which people, animals, or things exist.",
+    "definitionAr": "الظروف الطبيعية أو الاجتماعية التي يعيش فيها الناس أو الحيوانات أو توجد فيها الأشياء.",
+    "exampleEn": "A clean environment supports good health.",
+    "exampleAr": "تدعم البيئة النظيفة الصحة الجيدة."
+  },
+  {
+    "id": "term-especially",
+    "term": "especially",
+    "pronunciation": "/ɪˈspeʃəli/",
+    "translation": "خصوصاً؛ خاصة",
+    "definitionEn": "More than usual or more than others in a particular way.",
+    "definitionAr": "بدرجة أكبر من المعتاد أو من غيره في جانب معين.",
+    "exampleEn": "I enjoy science, especially biology.",
+    "exampleAr": "أستمتع بالعلوم، وخاصة علم الأحياء."
+  },
+  {
+    "id": "term-interest",
+    "term": "interest",
+    "pronunciation": "/ˈɪntrəst/",
+    "translation": "اهتمام؛ مصلحة؛ يثير الاهتمام",
+    "definitionEn": "A feeling of wanting to know about something, or an advantage or benefit.",
+    "definitionAr": "رغبة في معرفة شيء، أو منفعة أو فائدة.",
+    "exampleEn": "She has a strong interest in medicine.",
+    "exampleAr": "لديها اهتمام كبير بالطب."
+  },
+  {
+    "id": "term-knowledge",
+    "term": "knowledge",
+    "pronunciation": "/ˈnɑːlɪdʒ/",
+    "translation": "معرفة؛ علم",
+    "definitionEn": "Information and understanding gained through learning or experience.",
+    "definitionAr": "المعلومات والفهم المكتسبان من التعلم أو الخبرة.",
+    "exampleEn": "Reading increases knowledge.",
+    "exampleAr": "تزيد القراءة المعرفة."
+  },
+  {
+    "id": "term-language",
+    "term": "language",
+    "pronunciation": "/ˈlæŋɡwɪdʒ/",
+    "translation": "لغة",
+    "definitionEn": "A system of words and rules used by people to communicate.",
+    "definitionAr": "نظام من الكلمات والقواعد يستخدمه الناس للتواصل.",
+    "exampleEn": "English is an international language.",
+    "exampleAr": "الإنجليزية لغة عالمية."
+  },
+  {
+    "id": "term-method",
+    "term": "method",
+    "pronunciation": "/ˈmeθəd/",
+    "translation": "طريقة؛ منهج",
+    "definitionEn": "A particular way of doing something in an organized manner.",
+    "definitionAr": "طريقة معينة للقيام بشيء بصورة منظمة.",
+    "exampleEn": "This method makes learning easier.",
+    "exampleAr": "تجعل هذه الطريقة التعلم أسهل."
+  },
+  {
+    "id": "term-opportunity",
+    "term": "opportunity",
+    "pronunciation": "/ˌɑːpərˈtuːnəti/",
+    "translation": "فرصة؛ إمكانية",
+    "definitionEn": "A situation in which it is possible to do something useful or desired.",
+    "definitionAr": "حالة يصبح فيها القيام بشيء مفيد أو مرغوب ممكناً.",
+    "exampleEn": "This course offers an opportunity to practice.",
+    "exampleAr": "تتيح هذه الدورة فرصة للتدرب."
+  },
+  {
+    "id": "term-research",
+    "term": "research",
+    "pronunciation": "/rɪˈsɜːrtʃ/",
+    "translation": "بحث؛ يبحث",
+    "definitionEn": "Careful study to discover facts or develop new knowledge.",
+    "definitionAr": "دراسة دقيقة لاكتشاف الحقائق أو تطوير معرفة جديدة.",
+    "exampleEn": "The students conducted research on sleep.",
+    "exampleAr": "أجرى الطلاب بحثاً حول النوم."
   }
 ]
