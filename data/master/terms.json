@@ -1028,5 +1028,505 @@
     "definitionAr": "يمتلك معلومات أو فهماً حول شيء.",
     "exampleEn": "I know the answer.",
     "exampleAr": "أعرف الإجابة."
+  },
+  {
+    "id": "term-keep",
+    "term": "keep",
+    "pronunciation": "/kiːp/",
+    "translation": "يحتفظ؛ يُبقي",
+    "definitionEn": "To continue to have or hold something.",
+    "definitionAr": "يواصل امتلاك شيء أو الاحتفاظ به.",
+    "exampleEn": "Please keep this document safe.",
+    "exampleAr": "يرجى الاحتفاظ بهذه الوثيقة في مكان آمن."
+  },
+  {
+    "id": "term-kind",
+    "term": "kind",
+    "pronunciation": "/kaɪnd/",
+    "translation": "نوع؛ لطيف",
+    "definitionEn": "A type of thing; also, caring and helpful.",
+    "definitionAr": "نوع من الأشياء؛ وتأتي أيضاً بمعنى ودود ومساعد.",
+    "exampleEn": "What kind of music do you like?",
+    "exampleAr": "ما نوع الموسيقى التي تحبها؟"
+  },
+  {
+    "id": "term-large",
+    "term": "large",
+    "pronunciation": "/lɑːrdʒ/",
+    "translation": "كبير؛ واسع",
+    "definitionEn": "Big in size, amount, or degree.",
+    "definitionAr": "كبير في الحجم أو الكمية أو الدرجة.",
+    "exampleEn": "They live in a large house.",
+    "exampleAr": "يعيشون في منزل كبير."
+  },
+  {
+    "id": "term-last",
+    "term": "last",
+    "pronunciation": "/læst/",
+    "translation": "الأخير؛ يستمر",
+    "definitionEn": "Coming after all others; or continuing for a period.",
+    "definitionAr": "يأتي بعد جميع الأشياء الأخرى؛ أو يستمر مدة معينة.",
+    "exampleEn": "This is the last question.",
+    "exampleAr": "هذا هو السؤال الأخير."
+  },
+  {
+    "id": "term-late",
+    "term": "late",
+    "pronunciation": "/leɪt/",
+    "translation": "متأخر؛ متأخراً",
+    "definitionEn": "After the expected or usual time.",
+    "definitionAr": "بعد الوقت المتوقع أو المعتاد.",
+    "exampleEn": "The bus arrived late.",
+    "exampleAr": "وصلت الحافلة متأخرة."
+  },
+  {
+    "id": "term-learn",
+    "term": "learn",
+    "pronunciation": "/lɜːrn/",
+    "translation": "يتعلم",
+    "definitionEn": "To gain knowledge or skill through study or experience.",
+    "definitionAr": "يكتسب المعرفة أو المهارة من خلال الدراسة أو الخبرة.",
+    "exampleEn": "I learn something new every day.",
+    "exampleAr": "أتعلم شيئاً جديداً كل يوم."
+  },
+  {
+    "id": "term-leave",
+    "term": "leave",
+    "pronunciation": "/liːv/",
+    "translation": "يغادر؛ يترك",
+    "definitionEn": "To go away from a place or let something remain.",
+    "definitionAr": "يغادر مكاناً أو يترك شيئاً في موضعه.",
+    "exampleEn": "We leave home at seven.",
+    "exampleAr": "نغادر المنزل في السابعة."
+  },
+  {
+    "id": "term-less",
+    "term": "less",
+    "pronunciation": "/les/",
+    "translation": "أقل؛ بدرجة أقل",
+    "definitionEn": "A smaller amount or degree.",
+    "definitionAr": "كمية أو درجة أصغر.",
+    "exampleEn": "Try to use less sugar.",
+    "exampleAr": "حاول استخدام كمية أقل من السكر."
+  },
+  {
+    "id": "term-let",
+    "term": "let",
+    "pronunciation": "/let/",
+    "translation": "يسمح؛ يدع",
+    "definitionEn": "To allow someone to do something.",
+    "definitionAr": "يسمح لشخص بالقيام بشيء.",
+    "exampleEn": "Let me explain the problem.",
+    "exampleAr": "دعني أشرح المشكلة."
+  },
+  {
+    "id": "term-level",
+    "term": "level",
+    "pronunciation": "/ˈlevəl/",
+    "translation": "مستوى؛ درجة",
+    "definitionEn": "A position or amount on a scale.",
+    "definitionAr": "موضع أو مقدار على مقياس.",
+    "exampleEn": "Her English level is improving.",
+    "exampleAr": "مستواها في الإنجليزية يتحسن."
+  },
+  {
+    "id": "term-life",
+    "term": "life",
+    "pronunciation": "/laɪf/",
+    "translation": "حياة",
+    "definitionEn": "The condition of being alive; the period between birth and death.",
+    "definitionAr": "حالة الكائن الحي؛ والفترة بين الولادة والموت.",
+    "exampleEn": "Exercise is part of a healthy life.",
+    "exampleAr": "الرياضة جزء من الحياة الصحية."
+  },
+  {
+    "id": "term-light",
+    "term": "light",
+    "pronunciation": "/laɪt/",
+    "translation": "ضوء؛ خفيف",
+    "definitionEn": "Brightness that makes things visible; or something not heavy.",
+    "definitionAr": "إشعاع يجعل الأشياء مرئية؛ أو شيء غير ثقيل.",
+    "exampleEn": "Turn on the light, please.",
+    "exampleAr": "أشعل الضوء من فضلك."
+  },
+  {
+    "id": "term-like",
+    "term": "like",
+    "pronunciation": "/laɪk/",
+    "translation": "يحب؛ مثل",
+    "definitionEn": "To enjoy something, or to be similar to something.",
+    "definitionAr": "يستمتع بشيء أو يكون مشابهاً له.",
+    "exampleEn": "I like reading in the evening.",
+    "exampleAr": "أحب القراءة في المساء."
+  },
+  {
+    "id": "term-likely",
+    "term": "likely",
+    "pronunciation": "/ˈlaɪkli/",
+    "translation": "محتمل؛ مرجح",
+    "definitionEn": "Expected to happen or be true.",
+    "definitionAr": "يُتوقع حدوثه أو صحته.",
+    "exampleEn": "Rain is likely tomorrow.",
+    "exampleAr": "من المرجح هطول المطر غداً."
+  },
+  {
+    "id": "term-line",
+    "term": "line",
+    "pronunciation": "/laɪn/",
+    "translation": "خط؛ صف",
+    "definitionEn": "A long narrow mark, or a row of people or things.",
+    "definitionAr": "علامة طويلة ورفيعة أو صف من الأشخاص أو الأشياء.",
+    "exampleEn": "Draw a straight line.",
+    "exampleAr": "ارسم خطاً مستقيماً."
+  },
+  {
+    "id": "term-little",
+    "term": "little",
+    "pronunciation": "/ˈlɪtəl/",
+    "translation": "قليل؛ صغير",
+    "definitionEn": "Small in size or amount.",
+    "definitionAr": "صغير في الحجم أو الكمية.",
+    "exampleEn": "There is little time left.",
+    "exampleAr": "لم يتبقَّ سوى وقت قليل."
+  },
+  {
+    "id": "term-live",
+    "term": "live",
+    "pronunciation": "/lɪv/",
+    "translation": "يعيش؛ يسكن",
+    "definitionEn": "To be alive or make one's home somewhere.",
+    "definitionAr": "يكون على قيد الحياة أو يتخذ مكاناً سكناً له.",
+    "exampleEn": "They live near the university.",
+    "exampleAr": "يسكنون بالقرب من الجامعة."
+  },
+  {
+    "id": "term-local",
+    "term": "local",
+    "pronunciation": "/ˈloʊkəl/",
+    "translation": "محلي؛ قريب",
+    "definitionEn": "Related to a particular area or nearby place.",
+    "definitionAr": "مرتبط بمنطقة معينة أو مكان قريب.",
+    "exampleEn": "We visited the local market.",
+    "exampleAr": "زرنا السوق المحلي."
+  },
+  {
+    "id": "term-long",
+    "term": "long",
+    "pronunciation": "/lɔːŋ/",
+    "translation": "طويل؛ لمدة طويلة",
+    "definitionEn": "Having great length or lasting a long time.",
+    "definitionAr": "ذو امتداد كبير أو يستمر زمناً طويلاً.",
+    "exampleEn": "It was a long journey.",
+    "exampleAr": "كانت رحلة طويلة."
+  },
+  {
+    "id": "term-look",
+    "term": "look",
+    "pronunciation": "/lʊk/",
+    "translation": "ينظر؛ يبدو",
+    "definitionEn": "To direct your eyes toward something or appear in a certain way.",
+    "definitionAr": "يوجه عينيه نحو شيء أو يبدو بصفة معينة.",
+    "exampleEn": "Look at the picture carefully.",
+    "exampleAr": "انظر إلى الصورة بعناية."
+  },
+  {
+    "id": "term-lose",
+    "term": "lose",
+    "pronunciation": "/luːz/",
+    "translation": "يفقد؛ يخسر",
+    "definitionEn": "To no longer have something or fail to win.",
+    "definitionAr": "لا يعود يمتلك شيئاً أو يفشل في الفوز.",
+    "exampleEn": "Be careful not to lose your keys.",
+    "exampleAr": "احرص على ألا تفقد مفاتيحك."
+  },
+  {
+    "id": "term-lot",
+    "term": "lot",
+    "pronunciation": "/lɑːt/",
+    "translation": "الكثير؛ كمية كبيرة",
+    "definitionEn": "A large number or amount of something.",
+    "definitionAr": "عدد كبير أو كمية كبيرة من شيء.",
+    "exampleEn": "A lot of people attended the meeting.",
+    "exampleAr": "حضر كثير من الناس الاجتماع."
+  },
+  {
+    "id": "term-love",
+    "term": "love",
+    "pronunciation": "/lʌv/",
+    "translation": "حب؛ يحب",
+    "definitionEn": "A strong feeling of affection, or to feel that affection.",
+    "definitionAr": "شعور قوي بالمودة، أو الإحساس بهذه المودة.",
+    "exampleEn": "They love their children.",
+    "exampleAr": "إنهم يحبون أطفالهم."
+  },
+  {
+    "id": "term-low",
+    "term": "low",
+    "pronunciation": "/loʊ/",
+    "translation": "منخفض؛ قليل",
+    "definitionEn": "Not high in position, amount, or degree.",
+    "definitionAr": "ليس مرتفعاً من حيث الموقع أو المقدار أو الدرجة.",
+    "exampleEn": "The temperature is low today.",
+    "exampleAr": "درجة الحرارة منخفضة اليوم."
+  },
+  {
+    "id": "term-main",
+    "term": "main",
+    "pronunciation": "/meɪn/",
+    "translation": "رئيسي؛ أساسي",
+    "definitionEn": "Most important or having the greatest influence.",
+    "definitionAr": "الأكثر أهمية أو تأثيراً.",
+    "exampleEn": "This is the main reason for the delay.",
+    "exampleAr": "هذا هو السبب الرئيسي للتأخير."
+  },
+  {
+    "id": "term-make",
+    "term": "make",
+    "pronunciation": "/meɪk/",
+    "translation": "يصنع؛ يجعل",
+    "definitionEn": "To create, produce, or cause something to happen.",
+    "definitionAr": "ينشئ شيئاً أو ينتجه أو يتسبب في حدوثه.",
+    "exampleEn": "Can you make a cup of tea?",
+    "exampleAr": "هل يمكنك إعداد كوب من الشاي؟"
+  },
+  {
+    "id": "term-man",
+    "term": "man",
+    "pronunciation": "/mæn/",
+    "translation": "رجل",
+    "definitionEn": "An adult male person.",
+    "definitionAr": "شخص بالغ من الذكور.",
+    "exampleEn": "The man is waiting outside.",
+    "exampleAr": "الرجل ينتظر في الخارج."
+  },
+  {
+    "id": "term-many",
+    "term": "many",
+    "pronunciation": "/ˈmeni/",
+    "translation": "كثير؛ العديد",
+    "definitionEn": "A large number of people or things.",
+    "definitionAr": "عدد كبير من الأشخاص أو الأشياء.",
+    "exampleEn": "Many students use this library.",
+    "exampleAr": "يستخدم كثير من الطلاب هذه المكتبة."
+  },
+  {
+    "id": "term-matter",
+    "term": "matter",
+    "pronunciation": "/ˈmætər/",
+    "translation": "أمر؛ يهم؛ مادة",
+    "definitionEn": "A subject or situation; to be important; or physical substance.",
+    "definitionAr": "موضوع أو حالة؛ ويعني أيضاً أن يكون مهماً أو مادةً.",
+    "exampleEn": "Your opinion matters to us.",
+    "exampleAr": "رأيك مهم بالنسبة إلينا."
+  },
+  {
+    "id": "term-may",
+    "term": "may",
+    "pronunciation": "/meɪ/",
+    "translation": "قد؛ ربما؛ يجوز",
+    "definitionEn": "Used to express possibility or permission.",
+    "definitionAr": "تُستخدم للتعبير عن الاحتمال أو الإذن.",
+    "exampleEn": "You may leave now.",
+    "exampleAr": "يمكنك المغادرة الآن."
+  },
+  {
+    "id": "term-mean",
+    "term": "mean",
+    "pronunciation": "/miːn/",
+    "translation": "يعني؛ يقصد",
+    "definitionEn": "To have a particular meaning or intend something.",
+    "definitionAr": "يدل على معنى معين أو يقصد شيئاً.",
+    "exampleEn": "What does this word mean?",
+    "exampleAr": "ماذا تعني هذه الكلمة؟"
+  },
+  {
+    "id": "term-measure",
+    "term": "measure",
+    "pronunciation": "/ˈmeʒər/",
+    "translation": "يقيس؛ قياس",
+    "definitionEn": "To find the size, amount, or degree of something.",
+    "definitionAr": "يحدد حجم شيء أو كميته أو درجته.",
+    "exampleEn": "We need to measure the room.",
+    "exampleAr": "نحتاج إلى قياس الغرفة."
+  },
+  {
+    "id": "term-meet",
+    "term": "meet",
+    "pronunciation": "/miːt/",
+    "translation": "يلتقي؛ يقابل",
+    "definitionEn": "To come together with someone, often by arrangement.",
+    "definitionAr": "يجتمع مع شخص، غالباً بترتيب مسبق.",
+    "exampleEn": "I will meet my friend after class.",
+    "exampleAr": "سألتقي بصديقي بعد المحاضرة."
+  },
+  {
+    "id": "term-member",
+    "term": "member",
+    "pronunciation": "/ˈmembər/",
+    "translation": "عضو",
+    "definitionEn": "A person or thing that belongs to a group.",
+    "definitionAr": "شخص أو شيء ينتمي إلى مجموعة.",
+    "exampleEn": "She is a member of the team.",
+    "exampleAr": "هي عضو في الفريق."
+  },
+  {
+    "id": "term-mind",
+    "term": "mind",
+    "pronunciation": "/maɪnd/",
+    "translation": "عقل؛ ذهن؛ يمانع",
+    "definitionEn": "The part of a person that thinks and remembers; or to object.",
+    "definitionAr": "الجزء المسؤول عن التفكير والتذكر؛ ويأتي أيضاً بمعنى يعترض.",
+    "exampleEn": "Keep an open mind.",
+    "exampleAr": "حافظ على عقل منفتح."
+  },
+  {
+    "id": "term-minute",
+    "term": "minute",
+    "pronunciation": "/ˈmɪnɪt/",
+    "translation": "دقيقة؛ لحظة",
+    "definitionEn": "A unit of time equal to sixty seconds.",
+    "definitionAr": "وحدة زمنية تساوي ستين ثانية.",
+    "exampleEn": "Please wait a minute.",
+    "exampleAr": "يرجى الانتظار دقيقة."
+  },
+  {
+    "id": "term-miss",
+    "term": "miss",
+    "pronunciation": "/mɪs/",
+    "translation": "يفتقد؛ يفوّت؛ يخطئ",
+    "definitionEn": "To feel the absence of someone or fail to catch or attend something.",
+    "definitionAr": "يشعر بغياب شخص أو يفشل في اللحاق بشيء أو حضوره.",
+    "exampleEn": "I do not want to miss the lecture.",
+    "exampleAr": "لا أريد أن أفوّت المحاضرة."
+  },
+  {
+    "id": "term-money",
+    "term": "money",
+    "pronunciation": "/ˈmʌni/",
+    "translation": "مال؛ نقود",
+    "definitionEn": "What people use to buy goods and services.",
+    "definitionAr": "ما يستخدمه الناس لشراء السلع والخدمات.",
+    "exampleEn": "She saved money for a new phone.",
+    "exampleAr": "ادخرت المال لشراء هاتف جديد."
+  },
+  {
+    "id": "term-month",
+    "term": "month",
+    "pronunciation": "/mʌnθ/",
+    "translation": "شهر",
+    "definitionEn": "One of the twelve divisions of a year.",
+    "definitionAr": "أحد الأقسام الاثني عشر للسنة.",
+    "exampleEn": "The course starts next month.",
+    "exampleAr": "تبدأ الدورة الشهر القادم."
+  },
+  {
+    "id": "term-more",
+    "term": "more",
+    "pronunciation": "/mɔːr/",
+    "translation": "أكثر؛ المزيد",
+    "definitionEn": "A greater amount, number, or degree.",
+    "definitionAr": "كمية أو عدد أو درجة أكبر.",
+    "exampleEn": "Would you like more water?",
+    "exampleAr": "هل ترغب في المزيد من الماء؟"
+  },
+  {
+    "id": "term-most",
+    "term": "most",
+    "pronunciation": "/moʊst/",
+    "translation": "معظم؛ الأكثر",
+    "definitionEn": "The greatest amount or the majority of something.",
+    "definitionAr": "أكبر كمية أو غالبية شيء ما.",
+    "exampleEn": "Most students passed the exam.",
+    "exampleAr": "نجح معظم الطلاب في الامتحان."
+  },
+  {
+    "id": "term-move",
+    "term": "move",
+    "pronunciation": "/muːv/",
+    "translation": "يتحرك؛ ينقل؛ ينتقل",
+    "definitionEn": "To change position or cause something to change position.",
+    "definitionAr": "يغير موضعه أو يجعل شيئاً يغير موضعه.",
+    "exampleEn": "Please move the chair closer.",
+    "exampleAr": "يرجى نقل الكرسي إلى مكان أقرب."
+  },
+  {
+    "id": "term-much",
+    "term": "much",
+    "pronunciation": "/mʌtʃ/",
+    "translation": "كثير؛ مقدار كبير",
+    "definitionEn": "A large amount of something, especially an uncountable amount.",
+    "definitionAr": "كمية كبيرة من شيء، وخاصة ما لا يُعدّ.",
+    "exampleEn": "How much time do we have?",
+    "exampleAr": "كم من الوقت لدينا؟"
+  },
+  {
+    "id": "term-must",
+    "term": "must",
+    "pronunciation": "/mʌst/",
+    "translation": "يجب؛ لا بد",
+    "definitionEn": "Used to express necessity or strong obligation.",
+    "definitionAr": "تُستخدم للتعبير عن الضرورة أو الإلزام القوي.",
+    "exampleEn": "You must wear a seat belt.",
+    "exampleAr": "يجب أن ترتدي حزام الأمان."
+  },
+  {
+    "id": "term-name",
+    "term": "name",
+    "pronunciation": "/neɪm/",
+    "translation": "اسم؛ يسمّي",
+    "definitionEn": "A word used to identify a person or thing; or to give that word.",
+    "definitionAr": "كلمة تُستخدم للتعريف بشخص أو شيء؛ أو إعطاء تلك الكلمة.",
+    "exampleEn": "Please write your full name.",
+    "exampleAr": "يرجى كتابة اسمك الكامل."
+  },
+  {
+    "id": "term-near",
+    "term": "near",
+    "pronunciation": "/nɪr/",
+    "translation": "قريب؛ بالقرب من",
+    "definitionEn": "At a short distance from something.",
+    "definitionAr": "على مسافة قصيرة من شيء ما.",
+    "exampleEn": "The clinic is near the school.",
+    "exampleAr": "تقع العيادة بالقرب من المدرسة."
+  },
+  {
+    "id": "term-need",
+    "term": "need",
+    "pronunciation": "/niːd/",
+    "translation": "يحتاج؛ حاجة",
+    "definitionEn": "To require something because it is necessary or useful.",
+    "definitionAr": "يتطلب شيئاً لأنه ضروري أو مفيد.",
+    "exampleEn": "Plants need water to grow.",
+    "exampleAr": "تحتاج النباتات إلى الماء كي تنمو."
+  },
+  {
+    "id": "term-never",
+    "term": "never",
+    "pronunciation": "/ˈnevər/",
+    "translation": "أبداً؛ مطلقاً",
+    "definitionEn": "At no time; not ever.",
+    "definitionAr": "في أي وقت مطلقاً؛ ولا يحدث أبداً.",
+    "exampleEn": "He never arrives late.",
+    "exampleAr": "لا يصل متأخراً أبداً."
+  },
+  {
+    "id": "term-new",
+    "term": "new",
+    "pronunciation": "/nuː/",
+    "translation": "جديد",
+    "definitionEn": "Recently made, discovered, or introduced.",
+    "definitionAr": "صُنع أو اكتُشف أو قُدّم حديثاً.",
+    "exampleEn": "I bought a new notebook.",
+    "exampleAr": "اشتريت دفتراً جديداً."
+  },
+  {
+    "id": "term-next",
+    "term": "next",
+    "pronunciation": "/nekst/",
+    "translation": "التالي؛ القادم",
+    "definitionEn": "Coming immediately after the present one in order or time.",
+    "definitionAr": "يأتي مباشرة بعد الحالي من حيث الترتيب أو الزمن.",
+    "exampleEn": "The next lesson is about the heart.",
+    "exampleAr": "الدرس القادم عن القلب."
   }
 ]
