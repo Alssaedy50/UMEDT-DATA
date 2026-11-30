@@ -1,11 +1,11 @@
 {
   "catalogSchemaVersion": 1,
-  "catalogVersion": "20261130T145148Z",
+  "catalogVersion": "20261130T145452Z",
   "schemaVersion": 1,
   "minAppVersion": "2.4.7",
   "repository": "Alssaedy50/UMEDT-DATA",
   "branch": "main",
-  "generatedAt": "2026-11-30T14:51:48.404Z",
+  "generatedAt": "2026-11-30T14:54:52.615Z",
   "endpoints": {
     "catalogUrl": "https://raw.githubusercontent.com/Alssaedy50/UMEDT-DATA/main/data/catalog.json",
     "masterBaseUrl": "https://raw.githubusercontent.com/Alssaedy50/UMEDT-DATA/main/data/master/",
@@ -40,9 +40,9 @@
       "apiPath": "/data/master/terms.json",
       "schemaUrl": "docs/schemas/term.schema.json",
       "primaryKey": "id",
-      "recordCount": 153,
-      "sha256": "e5772fc847d0da5155210dc9257084c1fafb0608f7c82a0daa9cc8a9005c9d20",
-      "sizeBytes": 58827,
+      "recordCount": 261,
+      "sha256": "15bad7145f619a7527f8804ea31abd99840a5805cca77e6b0e64d494809ad0e7",
+      "sizeBytes": 103067,
       "mergeStrategy": "merge_preserve_user_state",
       "userProtectedFields": [
         "favorite",
@@ -60,7 +60,7 @@
         "definitionAr"
       ],
       "filterableFields": [],
-      "updatedAt": "2026-11-30T14:51:48.404Z"
+      "updatedAt": "2026-11-30T14:54:52.615Z"
     }
   ]
 }
