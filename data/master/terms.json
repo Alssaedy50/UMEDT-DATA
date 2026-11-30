@@ -1528,5 +1528,1085 @@
     "definitionAr": "يأتي مباشرة بعد الحالي من حيث الترتيب أو الزمن.",
     "exampleEn": "The next lesson is about the heart.",
     "exampleAr": "الدرس القادم عن القلب."
+  },
+  {
+    "id": "term-night",
+    "term": "night",
+    "pronunciation": "/naɪt/",
+    "translation": "ليل؛ ليلة",
+    "definitionEn": "The time between sunset and sunrise.",
+    "definitionAr": "الفترة بين غروب الشمس وشروقها.",
+    "exampleEn": "I study for an hour every night.",
+    "exampleAr": "أدرس لمدة ساعة كل ليلة."
+  },
+  {
+    "id": "term-north",
+    "term": "north",
+    "pronunciation": "/nɔːrθ/",
+    "translation": "الشمال؛ شمالي",
+    "definitionEn": "The direction opposite to south.",
+    "definitionAr": "الاتجاه المعاكس للجنوب.",
+    "exampleEn": "The city is north of the river.",
+    "exampleAr": "تقع المدينة شمال النهر."
+  },
+  {
+    "id": "term-note",
+    "term": "note",
+    "pronunciation": "/noʊt/",
+    "translation": "ملاحظة؛ يدوّن",
+    "definitionEn": "A short written record or a brief message.",
+    "definitionAr": "سجل كتابي قصير أو رسالة موجزة.",
+    "exampleEn": "Please make a note of the date.",
+    "exampleAr": "يرجى تدوين التاريخ."
+  },
+  {
+    "id": "term-notice",
+    "term": "notice",
+    "pronunciation": "/ˈnoʊtɪs/",
+    "translation": "يلاحظ؛ إشعار",
+    "definitionEn": "To become aware of something; or a written announcement.",
+    "definitionAr": "ينتبه إلى شيء؛ أو إعلان مكتوب.",
+    "exampleEn": "Did you notice the small change?",
+    "exampleAr": "هل لاحظت التغيير البسيط؟"
+  },
+  {
+    "id": "term-number",
+    "term": "number",
+    "pronunciation": "/ˈnʌmbər/",
+    "translation": "رقم؛ عدد",
+    "definitionEn": "A mathematical symbol or an amount counted in units.",
+    "definitionAr": "رمز رياضي أو كمية تُحسب بوحدات.",
+    "exampleEn": "Write your phone number here.",
+    "exampleAr": "اكتب رقم هاتفك هنا."
+  },
+  {
+    "id": "term-object",
+    "term": "object",
+    "pronunciation": "/ˈɑːbdʒekt/",
+    "translation": "شيء؛ غرض؛ يعترض",
+    "definitionEn": "A physical thing; as a verb, to express disagreement.",
+    "definitionAr": "شيء مادي؛ ويأتي فعلاً بمعنى يعترض.",
+    "exampleEn": "The object is made of wood.",
+    "exampleAr": "هذا الغرض مصنوع من الخشب."
+  },
+  {
+    "id": "term-offer",
+    "term": "offer",
+    "pronunciation": "/ˈɔːfər/",
+    "translation": "يعرض؛ عرض",
+    "definitionEn": "To present something for someone to accept or refuse.",
+    "definitionAr": "يقدم شيئاً ليقبله شخص أو يرفضه.",
+    "exampleEn": "They offered me a better position.",
+    "exampleAr": "عرضوا عليّ منصباً أفضل."
+  },
+  {
+    "id": "term-office",
+    "term": "office",
+    "pronunciation": "/ˈɔːfɪs/",
+    "translation": "مكتب؛ مقر عمل",
+    "definitionEn": "A place where people work, especially at desks.",
+    "definitionAr": "مكان يعمل فيه الناس، غالباً في مكاتب.",
+    "exampleEn": "Her office is on the second floor.",
+    "exampleAr": "مكتبها في الطابق الثاني."
+  },
+  {
+    "id": "term-often",
+    "term": "often",
+    "pronunciation": "/ˈɔːfən/",
+    "translation": "غالباً؛ كثيراً",
+    "definitionEn": "Many times or on many occasions.",
+    "definitionAr": "مرات كثيرة أو في مناسبات عديدة.",
+    "exampleEn": "We often study together.",
+    "exampleAr": "غالباً ما ندرس معاً."
+  },
+  {
+    "id": "term-once",
+    "term": "once",
+    "pronunciation": "/wʌns/",
+    "translation": "مرة واحدة؛ ذات مرة",
+    "definitionEn": "One time, or at some time in the past.",
+    "definitionAr": "مرة واحدة، أو في وقت ما في الماضي.",
+    "exampleEn": "I have visited that place once.",
+    "exampleAr": "زرت ذلك المكان مرة واحدة."
+  },
+  {
+    "id": "term-one",
+    "term": "one",
+    "pronunciation": "/wʌn/",
+    "translation": "واحد؛ أحد",
+    "definitionEn": "The number 1, or a single person or thing.",
+    "definitionAr": "العدد 1، أو شخص أو شيء واحد.",
+    "exampleEn": "One student answered the question.",
+    "exampleAr": "أجاب طالب واحد عن السؤال."
+  },
+  {
+    "id": "term-only",
+    "term": "only",
+    "pronunciation": "/ˈoʊnli/",
+    "translation": "فقط؛ الوحيد",
+    "definitionEn": "No more than; or the single one.",
+    "definitionAr": "ليس أكثر من ذلك؛ أو الشيء الوحيد.",
+    "exampleEn": "Only two people were present.",
+    "exampleAr": "كان هناك شخصان فقط."
+  },
+  {
+    "id": "term-open",
+    "term": "open",
+    "pronunciation": "/ˈoʊpən/",
+    "translation": "يفتح؛ مفتوح",
+    "definitionEn": "To move something so it is no longer closed.",
+    "definitionAr": "يجعل الشيء غير مغلق.",
+    "exampleEn": "Please open the window.",
+    "exampleAr": "يرجى فتح النافذة."
+  },
+  {
+    "id": "term-option",
+    "term": "option",
+    "pronunciation": "/ˈɑːpʃən/",
+    "translation": "خيار؛ اختيار متاح",
+    "definitionEn": "One of the choices that can be selected.",
+    "definitionAr": "أحد الاختيارات التي يمكن انتقاؤها.",
+    "exampleEn": "We have another option.",
+    "exampleAr": "لدينا خيار آخر."
+  },
+  {
+    "id": "term-order",
+    "term": "order",
+    "pronunciation": "/ˈɔːrdər/",
+    "translation": "ترتيب؛ طلب؛ يأمر",
+    "definitionEn": "The way things are arranged; or a request for goods or food.",
+    "definitionAr": "الطريقة التي تُرتب بها الأشياء؛ أو طلب السلع أو الطعام.",
+    "exampleEn": "The books are in alphabetical order.",
+    "exampleAr": "الكتب مرتبة حسب الترتيب الأبجدي."
+  },
+  {
+    "id": "term-other",
+    "term": "other",
+    "pronunciation": "/ˈʌðər/",
+    "translation": "آخر؛ أخرى",
+    "definitionEn": "Different from the one already mentioned.",
+    "definitionAr": "مختلف عن الشيء الذي ذُكر سابقاً.",
+    "exampleEn": "Do you have any other questions?",
+    "exampleAr": "هل لديك أي أسئلة أخرى؟"
+  },
+  {
+    "id": "term-our",
+    "term": "our",
+    "pronunciation": "/ˈaʊər/",
+    "translation": "لنا؛ خاصتنا",
+    "definitionEn": "Belonging to or connected with us.",
+    "definitionAr": "يدل على الملكية أو الصلة بنا.",
+    "exampleEn": "Our class starts at eight.",
+    "exampleAr": "تبدأ محاضرتنا في الثامنة."
+  },
+  {
+    "id": "term-out",
+    "term": "out",
+    "pronunciation": "/aʊt/",
+    "translation": "خارج؛ إلى الخارج",
+    "definitionEn": "Away from the inside of a place or thing.",
+    "definitionAr": "إلى خارج مكان أو شيء.",
+    "exampleEn": "The children are playing out in the garden.",
+    "exampleAr": "يلعب الأطفال في الخارج في الحديقة."
+  },
+  {
+    "id": "term-over",
+    "term": "over",
+    "pronunciation": "/ˈoʊvər/",
+    "translation": "فوق؛ عبر؛ أكثر من",
+    "definitionEn": "Above or across something; also more than a quantity.",
+    "definitionAr": "أعلى من شيء أو عابراً له؛ وتأتي أيضاً بمعنى أكثر من كمية.",
+    "exampleEn": "The plane flew over the city.",
+    "exampleAr": "حلّقت الطائرة فوق المدينة."
+  },
+  {
+    "id": "term-own",
+    "term": "own",
+    "pronunciation": "/oʊn/",
+    "translation": "خاص؛ يمتلك",
+    "definitionEn": "Belonging to a particular person; or to possess.",
+    "definitionAr": "مملوك لشخص معين؛ أو يمتلك شيئاً.",
+    "exampleEn": "She has her own room.",
+    "exampleAr": "لديها غرفة خاصة بها."
+  },
+  {
+    "id": "term-page",
+    "term": "page",
+    "pronunciation": "/peɪdʒ/",
+    "translation": "صفحة",
+    "definitionEn": "One side of a sheet of paper in a book or document.",
+    "definitionAr": "أحد وجهي ورقة في كتاب أو مستند.",
+    "exampleEn": "Read the first page carefully.",
+    "exampleAr": "اقرأ الصفحة الأولى بعناية."
+  },
+  {
+    "id": "term-pain",
+    "term": "pain",
+    "pronunciation": "/peɪn/",
+    "translation": "ألم؛ وجع",
+    "definitionEn": "A physical or emotional feeling of suffering.",
+    "definitionAr": "إحساس جسدي أو نفسي بالمعاناة.",
+    "exampleEn": "He felt pain in his shoulder.",
+    "exampleAr": "شعر بألم في كتفه."
+  },
+  {
+    "id": "term-paper",
+    "term": "paper",
+    "pronunciation": "/ˈpeɪpər/",
+    "translation": "ورق؛ ورقة؛ بحث",
+    "definitionEn": "A thin material for writing or printing; also an academic article.",
+    "definitionAr": "مادة رقيقة للكتابة أو الطباعة؛ وتأتي أيضاً بمعنى بحث علمي.",
+    "exampleEn": "Please write your answer on the paper.",
+    "exampleAr": "يرجى كتابة إجابتك على الورقة."
+  },
+  {
+    "id": "term-parent",
+    "term": "parent",
+    "pronunciation": "/ˈperənt/",
+    "translation": "والد؛ والدة",
+    "definitionEn": "A person's mother or father.",
+    "definitionAr": "أم الشخص أو أبوه.",
+    "exampleEn": "Every parent wants the best for their child.",
+    "exampleAr": "يريد كل والد الأفضل لطفله."
+  },
+  {
+    "id": "term-part",
+    "term": "part",
+    "pronunciation": "/pɑːrt/",
+    "translation": "جزء؛ قسم؛ دور",
+    "definitionEn": "A piece or section of something larger.",
+    "definitionAr": "قطعة أو قسم من شيء أكبر.",
+    "exampleEn": "This is an important part of the lesson.",
+    "exampleAr": "هذا جزء مهم من الدرس."
+  },
+  {
+    "id": "term-party",
+    "term": "party",
+    "pronunciation": "/ˈpɑːrti/",
+    "translation": "حفلة؛ طرف؛ حزب",
+    "definitionEn": "A social gathering, or a group involved in an activity.",
+    "definitionAr": "تجمع اجتماعي، أو مجموعة تشارك في نشاط.",
+    "exampleEn": "We went to a birthday party.",
+    "exampleAr": "ذهبنا إلى حفلة عيد ميلاد."
+  },
+  {
+    "id": "term-pass",
+    "term": "pass",
+    "pronunciation": "/pæs/",
+    "translation": "يمر؛ يجتاز؛ ينجح",
+    "definitionEn": "To move past something or succeed in a test.",
+    "definitionAr": "يتجاوز شيئاً أو ينجح في اختبار.",
+    "exampleEn": "She hopes to pass the exam.",
+    "exampleAr": "تأمل أن تنجح في الامتحان."
+  },
+  {
+    "id": "term-past",
+    "term": "past",
+    "pronunciation": "/pæst/",
+    "translation": "الماضي؛ سابق",
+    "definitionEn": "The time before the present.",
+    "definitionAr": "الزمن الذي سبق الحاضر.",
+    "exampleEn": "We learned about this in the past.",
+    "exampleAr": "تعلمنا عن هذا في الماضي."
+  },
+  {
+    "id": "term-pay",
+    "term": "pay",
+    "pronunciation": "/peɪ/",
+    "translation": "يدفع؛ أجر",
+    "definitionEn": "To give money in exchange for goods or services.",
+    "definitionAr": "يعطي المال مقابل السلع أو الخدمات.",
+    "exampleEn": "I need to pay the bill.",
+    "exampleAr": "أحتاج إلى دفع الفاتورة."
+  },
+  {
+    "id": "term-perhaps",
+    "term": "perhaps",
+    "pronunciation": "/pərˈhæps/",
+    "translation": "ربما؛ لعل",
+    "definitionEn": "Used to express possibility or uncertainty.",
+    "definitionAr": "تُستخدم للتعبير عن الاحتمال أو عدم اليقين.",
+    "exampleEn": "Perhaps we can meet tomorrow.",
+    "exampleAr": "ربما يمكننا اللقاء غداً."
+  },
+  {
+    "id": "term-person",
+    "term": "person",
+    "pronunciation": "/ˈpɜːrsən/",
+    "translation": "شخص",
+    "definitionEn": "A human being considered as an individual.",
+    "definitionAr": "إنسان يُنظر إليه بوصفه فرداً.",
+    "exampleEn": "Each person has a different opinion.",
+    "exampleAr": "لكل شخص رأي مختلف."
+  },
+  {
+    "id": "term-phone",
+    "term": "phone",
+    "pronunciation": "/foʊn/",
+    "translation": "هاتف؛ يتصل",
+    "definitionEn": "A device used to communicate over a distance; or to call someone.",
+    "definitionAr": "جهاز يُستخدم للتواصل عن بُعد؛ أو الاتصال بشخص.",
+    "exampleEn": "My phone needs charging.",
+    "exampleAr": "يحتاج هاتفي إلى الشحن."
+  },
+  {
+    "id": "term-picture",
+    "term": "picture",
+    "pronunciation": "/ˈpɪktʃər/",
+    "translation": "صورة؛ يرسم",
+    "definitionEn": "An image or photograph of someone or something.",
+    "definitionAr": "صورة لشخص أو شيء.",
+    "exampleEn": "She took a picture of the building.",
+    "exampleAr": "التقطت صورة للمبنى."
+  },
+  {
+    "id": "term-place",
+    "term": "place",
+    "pronunciation": "/pleɪs/",
+    "translation": "مكان؛ يضع",
+    "definitionEn": "A particular area or position; or to put something somewhere.",
+    "definitionAr": "منطقة أو موقع معين؛ أو يضع شيئاً في مكان.",
+    "exampleEn": "This is a quiet place to study.",
+    "exampleAr": "هذا مكان هادئ للدراسة."
+  },
+  {
+    "id": "term-plan",
+    "term": "plan",
+    "pronunciation": "/plæn/",
+    "translation": "خطة؛ يخطط",
+    "definitionEn": "A set of decisions about what to do and how to do it.",
+    "definitionAr": "مجموعة قرارات حول ما يجب فعله وكيفية تنفيذه.",
+    "exampleEn": "We need a clear study plan.",
+    "exampleAr": "نحتاج إلى خطة دراسة واضحة."
+  },
+  {
+    "id": "term-play",
+    "term": "play",
+    "pronunciation": "/pleɪ/",
+    "translation": "يلعب؛ يعزف؛ مسرحية",
+    "definitionEn": "To take part in a game or perform music.",
+    "definitionAr": "يشارك في لعبة أو يؤدي الموسيقى.",
+    "exampleEn": "The children play football after school.",
+    "exampleAr": "يلعب الأطفال كرة القدم بعد المدرسة."
+  },
+  {
+    "id": "term-point",
+    "term": "point",
+    "pronunciation": "/pɔɪnt/",
+    "translation": "نقطة؛ يشير",
+    "definitionEn": "A particular detail or position; or to direct attention toward something.",
+    "definitionAr": "تفصيل أو موضع محدد؛ أو يوجه الانتباه إلى شيء.",
+    "exampleEn": "She made an important point.",
+    "exampleAr": "ذكرت نقطة مهمة."
+  },
+  {
+    "id": "term-possible",
+    "term": "possible",
+    "pronunciation": "/ˈpɑːsəbəl/",
+    "translation": "ممكن؛ محتمل",
+    "definitionEn": "Able to happen or be done.",
+    "definitionAr": "يمكن أن يحدث أو يُنفذ.",
+    "exampleEn": "Is it possible to finish today?",
+    "exampleAr": "هل من الممكن الانتهاء اليوم؟"
+  },
+  {
+    "id": "term-power",
+    "term": "power",
+    "pronunciation": "/ˈpaʊər/",
+    "translation": "قوة؛ طاقة؛ سلطة",
+    "definitionEn": "The ability to act or control; or energy used to operate something.",
+    "definitionAr": "القدرة على الفعل أو التحكم؛ أو الطاقة اللازمة لتشغيل شيء.",
+    "exampleEn": "The machine needs electrical power.",
+    "exampleAr": "تحتاج الآلة إلى طاقة كهربائية."
+  },
+  {
+    "id": "term-practice",
+    "term": "practice",
+    "pronunciation": "/ˈpræktɪs/",
+    "translation": "ممارسة؛ يتدرب",
+    "definitionEn": "Repeated activity used to improve a skill.",
+    "definitionAr": "نشاط متكرر يُستخدم لتحسين مهارة.",
+    "exampleEn": "Daily practice improves pronunciation.",
+    "exampleAr": "الممارسة اليومية تحسن النطق."
+  },
+  {
+    "id": "term-prepare",
+    "term": "prepare",
+    "pronunciation": "/prɪˈper/",
+    "translation": "يحضّر؛ يستعد",
+    "definitionEn": "To make something or oneself ready for an event.",
+    "definitionAr": "يجعل شيئاً أو نفسه جاهزاً لحدث ما.",
+    "exampleEn": "I need to prepare for the exam.",
+    "exampleAr": "أحتاج إلى الاستعداد للامتحان."
+  },
+  {
+    "id": "term-present",
+    "term": "present",
+    "pronunciation": "/ˈprezənt/",
+    "translation": "حاضر؛ هدية؛ يقدم",
+    "definitionEn": "Existing now; a gift; or to show information to others.",
+    "definitionAr": "موجود الآن؛ أو هدية؛ أو يعرض معلومات للآخرين.",
+    "exampleEn": "She will present the results tomorrow.",
+    "exampleAr": "ستعرض النتائج غداً."
+  },
+  {
+    "id": "term-price",
+    "term": "price",
+    "pronunciation": "/praɪs/",
+    "translation": "سعر؛ ثمن",
+    "definitionEn": "The amount of money required to buy something.",
+    "definitionAr": "مقدار المال المطلوب لشراء شيء.",
+    "exampleEn": "The price of the book is reasonable.",
+    "exampleAr": "سعر الكتاب معقول."
+  },
+  {
+    "id": "term-problem",
+    "term": "problem",
+    "pronunciation": "/ˈprɑːbləm/",
+    "translation": "مشكلة؛ مسألة",
+    "definitionEn": "A situation that is difficult to understand or deal with.",
+    "definitionAr": "حالة يصعب فهمها أو التعامل معها.",
+    "exampleEn": "We must solve this problem.",
+    "exampleAr": "يجب أن نحل هذه المشكلة."
+  },
+  {
+    "id": "term-process",
+    "term": "process",
+    "pronunciation": "/ˈprɑːses/",
+    "translation": "عملية؛ يعالج",
+    "definitionEn": "A series of actions that produce a result; or to deal with information.",
+    "definitionAr": "سلسلة من الأفعال التي تؤدي إلى نتيجة؛ أو يتعامل مع المعلومات.",
+    "exampleEn": "Learning a language is a gradual process.",
+    "exampleAr": "تعلم اللغة عملية تدريجية."
+  },
+  {
+    "id": "term-produce",
+    "term": "produce",
+    "pronunciation": "/prəˈduːs/",
+    "translation": "ينتج؛ يُنتج",
+    "definitionEn": "To make or create something, especially in large amounts.",
+    "definitionAr": "يصنع أو ينشئ شيئاً، خاصة بكميات كبيرة.",
+    "exampleEn": "This factory produces medical equipment.",
+    "exampleAr": "ينتج هذا المصنع معدات طبية."
+  },
+  {
+    "id": "term-product",
+    "term": "product",
+    "pronunciation": "/ˈprɑːdʌkt/",
+    "translation": "منتج؛ حاصل ضرب",
+    "definitionEn": "Something made or grown to be sold; or the result of multiplication.",
+    "definitionAr": "شيء صُنع أو زُرع للبيع؛ أو ناتج عملية الضرب.",
+    "exampleEn": "The company launched a new product.",
+    "exampleAr": "أطلقت الشركة منتجاً جديداً."
+  },
+  {
+    "id": "term-program",
+    "term": "program",
+    "pronunciation": "/ˈproʊɡræm/",
+    "translation": "برنامج؛ يبرمج",
+    "definitionEn": "A planned set of activities or instructions for a computer.",
+    "definitionAr": "مجموعة أنشطة مخططة أو تعليمات للحاسوب.",
+    "exampleEn": "The university offers a training program.",
+    "exampleAr": "تقدم الجامعة برنامجاً تدريبياً."
+  },
+  {
+    "id": "term-provide",
+    "term": "provide",
+    "pronunciation": "/prəˈvaɪd/",
+    "translation": "يوفر؛ يقدم",
+    "definitionEn": "To give or make something available.",
+    "definitionAr": "يعطي شيئاً أو يجعله متاحاً.",
+    "exampleEn": "The library provides free internet access.",
+    "exampleAr": "توفر المكتبة اتصالاً مجانياً بالإنترنت."
+  },
+  {
+    "id": "term-public",
+    "term": "public",
+    "pronunciation": "/ˈpʌblɪk/",
+    "translation": "عام؛ الجمهور",
+    "definitionEn": "Related to all people in a community rather than private individuals.",
+    "definitionAr": "مرتبط بجميع أفراد المجتمع لا بالأفراد على نحو خاص.",
+    "exampleEn": "The park is open to the public.",
+    "exampleAr": "الحديقة مفتوحة للجمهور."
+  },
+  {
+    "id": "term-pull",
+    "term": "pull",
+    "pronunciation": "/pʊl/",
+    "translation": "يسحب؛ يجذب",
+    "definitionEn": "To move something toward oneself by using force.",
+    "definitionAr": "يحرك شيئاً باتجاه نفسه باستخدام القوة.",
+    "exampleEn": "Pull the door gently.",
+    "exampleAr": "اسحب الباب برفق."
+  },
+  {
+    "id": "term-push",
+    "term": "push",
+    "pronunciation": "/pʊʃ/",
+    "translation": "يدفع؛ يضغط",
+    "definitionEn": "To move something away by applying force.",
+    "definitionAr": "يحرك شيئاً بعيداً عنه باستخدام القوة.",
+    "exampleEn": "Push the button to start the machine.",
+    "exampleAr": "اضغط الزر لتشغيل الآلة."
+  },
+  {
+    "id": "term-question",
+    "term": "question",
+    "pronunciation": "/ˈkwestʃən/",
+    "translation": "سؤال؛ يسأل",
+    "definitionEn": "A sentence or request asking for information.",
+    "definitionAr": "جملة أو طلب للحصول على معلومة.",
+    "exampleEn": "Please answer the first question.",
+    "exampleAr": "يرجى الإجابة عن السؤال الأول."
+  },
+  {
+    "id": "term-quick",
+    "term": "quick",
+    "pronunciation": "/kwɪk/",
+    "translation": "سريع؛ عاجل",
+    "definitionEn": "Done or happening in a short time.",
+    "definitionAr": "يحدث أو يُنجز في وقت قصير.",
+    "exampleEn": "We need a quick decision.",
+    "exampleAr": "نحتاج إلى قرار سريع."
+  },
+  {
+    "id": "term-quite",
+    "term": "quite",
+    "pronunciation": "/kwaɪt/",
+    "translation": "إلى حد ما؛ تماماً",
+    "definitionEn": "To a certain degree, or completely in some contexts.",
+    "definitionAr": "إلى درجة معينة، أو تماماً في بعض السياقات.",
+    "exampleEn": "The test was quite difficult.",
+    "exampleAr": "كان الاختبار صعباً إلى حد كبير."
+  },
+  {
+    "id": "term-raise",
+    "term": "raise",
+    "pronunciation": "/reɪz/",
+    "translation": "يرفع؛ يزيد؛ يربي",
+    "definitionEn": "To move something upward or increase an amount.",
+    "definitionAr": "يحرك شيئاً إلى الأعلى أو يزيد مقداراً.",
+    "exampleEn": "They plan to raise the price.",
+    "exampleAr": "يخططون لزيادة السعر."
+  },
+  {
+    "id": "term-reach",
+    "term": "reach",
+    "pronunciation": "/riːtʃ/",
+    "translation": "يصل؛ يبلغ؛ يتناول",
+    "definitionEn": "To arrive at a place or level, or stretch out to touch something.",
+    "definitionAr": "يصل إلى مكان أو مستوى، أو يمد يده للمس شيء.",
+    "exampleEn": "We reached the station on time.",
+    "exampleAr": "وصلنا إلى المحطة في الوقت المحدد."
+  },
+  {
+    "id": "term-read",
+    "term": "read",
+    "pronunciation": "/riːd/",
+    "translation": "يقرأ",
+    "definitionEn": "To look at and understand written words.",
+    "definitionAr": "ينظر إلى الكلمات المكتوبة ويفهمها.",
+    "exampleEn": "I read a chapter every morning.",
+    "exampleAr": "أقرأ فصلاً كل صباح."
+  },
+  {
+    "id": "term-reason",
+    "term": "reason",
+    "pronunciation": "/ˈriːzən/",
+    "translation": "سبب؛ منطق",
+    "definitionEn": "An explanation for an event or a basis for a decision.",
+    "definitionAr": "تفسير لحدث أو أساس لاتخاذ قرار.",
+    "exampleEn": "What is the reason for the change?",
+    "exampleAr": "ما سبب التغيير؟"
+  },
+  {
+    "id": "term-receive",
+    "term": "receive",
+    "pronunciation": "/rɪˈsiːv/",
+    "translation": "يتلقى؛ يستلم",
+    "definitionEn": "To get or be given something.",
+    "definitionAr": "يحصل على شيء أو يُعطى له.",
+    "exampleEn": "Did you receive my message?",
+    "exampleAr": "هل استلمت رسالتي؟"
+  },
+  {
+    "id": "term-record",
+    "term": "record",
+    "pronunciation": "/ˈrekərd/",
+    "translation": "سجل؛ يسجل",
+    "definitionEn": "A written or stored account of information; or to capture sound or images.",
+    "definitionAr": "توثيق مكتوب أو محفوظ للمعلومات؛ أو تسجيل الصوت أو الصور.",
+    "exampleEn": "Please record the patient's temperature.",
+    "exampleAr": "يرجى تسجيل درجة حرارة المريض."
+  },
+  {
+    "id": "term-red",
+    "term": "red",
+    "pronunciation": "/red/",
+    "translation": "أحمر",
+    "definitionEn": "Having the color of blood or ripe strawberries.",
+    "definitionAr": "له لون الدم أو الفراولة الناضجة.",
+    "exampleEn": "She wore a red dress.",
+    "exampleAr": "ارتدت فستاناً أحمر."
+  },
+  {
+    "id": "term-report",
+    "term": "report",
+    "pronunciation": "/rɪˈpɔːrt/",
+    "translation": "تقرير؛ يبلّغ",
+    "definitionEn": "A written or spoken account of information; or to give information officially.",
+    "definitionAr": "عرض مكتوب أو شفهي للمعلومات؛ أو يقدم معلومات رسمية.",
+    "exampleEn": "The student submitted the report.",
+    "exampleAr": "سلّم الطالب التقرير."
+  },
+  {
+    "id": "term-result",
+    "term": "result",
+    "pronunciation": "/rɪˈzʌlt/",
+    "translation": "نتيجة؛ ينتج عن",
+    "definitionEn": "The outcome of an action, event, or process.",
+    "definitionAr": "حصيلة فعل أو حدث أو عملية.",
+    "exampleEn": "The test result was normal.",
+    "exampleAr": "كانت نتيجة الفحص طبيعية."
+  },
+  {
+    "id": "term-return",
+    "term": "return",
+    "pronunciation": "/rɪˈtɜːrn/",
+    "translation": "يعود؛ يعيد؛ إرجاع",
+    "definitionEn": "To come or go back to a place or person.",
+    "definitionAr": "يرجع إلى مكان أو شخص.",
+    "exampleEn": "I will return home after class.",
+    "exampleAr": "سأعود إلى المنزل بعد المحاضرة."
+  },
+  {
+    "id": "term-rule",
+    "term": "rule",
+    "pronunciation": "/ruːl/",
+    "translation": "قاعدة؛ قانون؛ يحكم",
+    "definitionEn": "An instruction that says what is allowed or expected.",
+    "definitionAr": "تعليمات تحدد ما هو مسموح أو متوقع.",
+    "exampleEn": "Every laboratory has safety rules.",
+    "exampleAr": "لكل مختبر قواعد سلامة."
+  },
+  {
+    "id": "term-save",
+    "term": "save",
+    "pronunciation": "/seɪv/",
+    "translation": "ينقذ؛ يحفظ؛ يدخر",
+    "definitionEn": "To keep something safe or store it for later use.",
+    "definitionAr": "يحافظ على شيء آمناً أو يخزنه لاستخدامه لاحقاً.",
+    "exampleEn": "Save your work before closing the file.",
+    "exampleAr": "احفظ عملك قبل إغلاق الملف."
+  },
+  {
+    "id": "term-second",
+    "term": "second",
+    "pronunciation": "/ˈsekənd/",
+    "translation": "ثانٍ؛ ثانية",
+    "definitionEn": "Coming after the first; or a unit of time equal to one sixtieth of a minute.",
+    "definitionAr": "يأتي بعد الأول؛ أو وحدة زمنية تساوي جزءاً من ستين من الدقيقة.",
+    "exampleEn": "Wait for one second.",
+    "exampleAr": "انتظر ثانية واحدة."
+  },
+  {
+    "id": "term-seem",
+    "term": "seem",
+    "pronunciation": "/siːm/",
+    "translation": "يبدو؛ يظهر",
+    "definitionEn": "To give the impression of being something.",
+    "definitionAr": "يعطي انطباعاً بأنه شيء معين.",
+    "exampleEn": "You seem tired today.",
+    "exampleAr": "يبدو أنك متعب اليوم."
+  },
+  {
+    "id": "term-sell",
+    "term": "sell",
+    "pronunciation": "/sel/",
+    "translation": "يبيع",
+    "definitionEn": "To give something to someone in exchange for money.",
+    "definitionAr": "يعطي شيئاً لشخص مقابل المال.",
+    "exampleEn": "They sell books online.",
+    "exampleAr": "يبيعون الكتب عبر الإنترنت."
+  },
+  {
+    "id": "term-send",
+    "term": "send",
+    "pronunciation": "/send/",
+    "translation": "يرسل؛ يبعث",
+    "definitionEn": "To cause something to go to another person or place.",
+    "definitionAr": "يجعل شيئاً ينتقل إلى شخص أو مكان آخر.",
+    "exampleEn": "Please send me the document.",
+    "exampleAr": "يرجى إرسال المستند إليّ."
+  },
+  {
+    "id": "term-service",
+    "term": "service",
+    "pronunciation": "/ˈsɜːrvɪs/",
+    "translation": "خدمة؛ مرفق",
+    "definitionEn": "Work done to help someone or meet a need.",
+    "definitionAr": "عمل يُنجز لمساعدة شخص أو تلبية حاجة.",
+    "exampleEn": "The hospital provides an emergency service.",
+    "exampleAr": "تقدم المستشفى خدمة الطوارئ."
+  },
+  {
+    "id": "term-set",
+    "term": "set",
+    "pronunciation": "/set/",
+    "translation": "مجموعة؛ يضع؛ يحدد",
+    "definitionEn": "A group of things; or to put something in a particular position.",
+    "definitionAr": "مجموعة من الأشياء؛ أو يضع شيئاً في موضع محدد.",
+    "exampleEn": "Set the alarm for six o'clock.",
+    "exampleAr": "اضبط المنبه على الساعة السادسة."
+  },
+  {
+    "id": "term-several",
+    "term": "several",
+    "pronunciation": "/ˈsevrəl/",
+    "translation": "عدة؛ بعض",
+    "definitionEn": "More than two but not many.",
+    "definitionAr": "أكثر من اثنين ولكن ليس عدداً كبيراً.",
+    "exampleEn": "Several students asked the same question.",
+    "exampleAr": "طرح عدة طلاب السؤال نفسه."
+  },
+  {
+    "id": "term-share",
+    "term": "share",
+    "pronunciation": "/ʃer/",
+    "translation": "يشارك؛ يتقاسم",
+    "definitionEn": "To use or have something together with others.",
+    "definitionAr": "يستخدم شيئاً أو يمتلكه بالاشتراك مع الآخرين.",
+    "exampleEn": "We share the same classroom.",
+    "exampleAr": "نتشارك الصف نفسه."
+  },
+  {
+    "id": "term-short",
+    "term": "short",
+    "pronunciation": "/ʃɔːrt/",
+    "translation": "قصير؛ موجز",
+    "definitionEn": "Small in length, height, or duration.",
+    "definitionAr": "قليل الطول أو الارتفاع أو المدة.",
+    "exampleEn": "The meeting was short.",
+    "exampleAr": "كان الاجتماع قصيراً."
+  },
+  {
+    "id": "term-side",
+    "term": "side",
+    "pronunciation": "/saɪd/",
+    "translation": "جانب؛ طرف",
+    "definitionEn": "A position or surface that is next to or part of something.",
+    "definitionAr": "موضع أو سطح يقع بجانب شيء أو يشكل جزءاً منه.",
+    "exampleEn": "Write your name on the left side.",
+    "exampleAr": "اكتب اسمك في الجانب الأيسر."
+  },
+  {
+    "id": "term-small",
+    "term": "small",
+    "pronunciation": "/smɔːl/",
+    "translation": "صغير؛ قليل",
+    "definitionEn": "Limited in size, amount, or importance.",
+    "definitionAr": "محدود الحجم أو الكمية أو الأهمية.",
+    "exampleEn": "The room has a small window.",
+    "exampleAr": "تحتوي الغرفة على نافذة صغيرة."
+  },
+  {
+    "id": "term-sometimes",
+    "term": "sometimes",
+    "pronunciation": "/ˈsʌmtaɪmz/",
+    "translation": "أحياناً",
+    "definitionEn": "On some occasions but not always.",
+    "definitionAr": "في بعض المناسبات وليس دائماً.",
+    "exampleEn": "I sometimes walk to university.",
+    "exampleAr": "أمشي أحياناً إلى الجامعة."
+  },
+  {
+    "id": "term-sound",
+    "term": "sound",
+    "pronunciation": "/saʊnd/",
+    "translation": "صوت؛ يبدو",
+    "definitionEn": "Something heard; or to seem a particular way.",
+    "definitionAr": "شيء يُسمع؛ أو يبدو على نحو معين.",
+    "exampleEn": "I heard a strange sound outside.",
+    "exampleAr": "سمعت صوتاً غريباً في الخارج."
+  },
+  {
+    "id": "term-speak",
+    "term": "speak",
+    "pronunciation": "/spiːk/",
+    "translation": "يتحدث؛ يتكلم",
+    "definitionEn": "To use words to communicate with someone.",
+    "definitionAr": "يستخدم الكلمات للتواصل مع شخص.",
+    "exampleEn": "She can speak three languages.",
+    "exampleAr": "تستطيع التحدث بثلاث لغات."
+  },
+  {
+    "id": "term-special",
+    "term": "special",
+    "pronunciation": "/ˈspeʃəl/",
+    "translation": "خاص؛ مميز",
+    "definitionEn": "Different from ordinary things in a way that is important.",
+    "definitionAr": "مختلف عن الأشياء العادية بطريقة مهمة.",
+    "exampleEn": "Today is a special day.",
+    "exampleAr": "اليوم يوم مميز."
+  },
+  {
+    "id": "term-spend",
+    "term": "spend",
+    "pronunciation": "/spend/",
+    "translation": "ينفق؛ يقضي وقتاً",
+    "definitionEn": "To use money, time, or effort for a purpose.",
+    "definitionAr": "يستخدم المال أو الوقت أو الجهد لغرض معين.",
+    "exampleEn": "I spend two hours studying each day.",
+    "exampleAr": "أقضي ساعتين في الدراسة كل يوم."
+  },
+  {
+    "id": "term-stand",
+    "term": "stand",
+    "pronunciation": "/stænd/",
+    "translation": "يقف؛ يتحمل",
+    "definitionEn": "To be in an upright position; or to tolerate something.",
+    "definitionAr": "يكون في وضع قائم؛ أو يتحمل شيئاً.",
+    "exampleEn": "Please stand near the door.",
+    "exampleAr": "يرجى الوقوف بالقرب من الباب."
+  },
+  {
+    "id": "term-state",
+    "term": "state",
+    "pronunciation": "/steɪt/",
+    "translation": "حالة؛ ولاية؛ يصرح",
+    "definitionEn": "A condition or political area; or to express something clearly.",
+    "definitionAr": "وضع أو منطقة سياسية؛ أو يعبّر عن شيء بوضوح.",
+    "exampleEn": "Please state your full name.",
+    "exampleAr": "يرجى ذكر اسمك الكامل."
+  },
+  {
+    "id": "term-story",
+    "term": "story",
+    "pronunciation": "/ˈstɔːri/",
+    "translation": "قصة؛ حكاية",
+    "definitionEn": "A description of events, real or imagined.",
+    "definitionAr": "وصف لأحداث حقيقية أو متخيلة.",
+    "exampleEn": "He told us an interesting story.",
+    "exampleAr": "حكى لنا قصة ممتعة."
+  },
+  {
+    "id": "term-study",
+    "term": "study",
+    "pronunciation": "/ˈstʌdi/",
+    "translation": "يدرس؛ دراسة",
+    "definitionEn": "To learn about a subject; or the activity of learning.",
+    "definitionAr": "يتعلم موضوعاً؛ أو نشاط التعلم نفسه.",
+    "exampleEn": "I study English every evening.",
+    "exampleAr": "أدرس الإنجليزية كل مساء."
+  },
+  {
+    "id": "term-system",
+    "term": "system",
+    "pronunciation": "/ˈsɪstəm/",
+    "translation": "نظام؛ منظومة",
+    "definitionEn": "A group of connected parts that work together.",
+    "definitionAr": "مجموعة أجزاء مترابطة تعمل معاً.",
+    "exampleEn": "The body has several organ systems.",
+    "exampleAr": "يحتوي الجسم على عدة أجهزة من الأعضاء."
+  },
+  {
+    "id": "term-take",
+    "term": "take",
+    "pronunciation": "/teɪk/",
+    "translation": "يأخذ؛ يتناول؛ يستغرق",
+    "definitionEn": "To get or carry something, or to perform an action.",
+    "definitionAr": "يحصل على شيء أو يحمله، أو يؤدي فعلاً.",
+    "exampleEn": "Take your notebook to class.",
+    "exampleAr": "خذ دفترك إلى المحاضرة."
+  },
+  {
+    "id": "term-talk",
+    "term": "talk",
+    "pronunciation": "/tɔːk/",
+    "translation": "يتحدث؛ محادثة",
+    "definitionEn": "To speak with someone in an informal way.",
+    "definitionAr": "يتحدث مع شخص بطريقة غير رسمية.",
+    "exampleEn": "We need to talk about the plan.",
+    "exampleAr": "نحتاج إلى التحدث عن الخطة."
+  },
+  {
+    "id": "term-tell",
+    "term": "tell",
+    "pronunciation": "/tel/",
+    "translation": "يخبر؛ يروي",
+    "definitionEn": "To give information to someone using words.",
+    "definitionAr": "يعطي شخصاً معلومات باستخدام الكلمات.",
+    "exampleEn": "Please tell me the truth.",
+    "exampleAr": "يرجى إخباري بالحقيقة."
+  },
+  {
+    "id": "term-term",
+    "term": "term",
+    "pronunciation": "/tɜːrm/",
+    "translation": "مصطلح؛ فترة؛ فصل دراسي",
+    "definitionEn": "A word with a particular meaning, or a fixed period of time.",
+    "definitionAr": "كلمة ذات معنى محدد، أو مدة زمنية ثابتة.",
+    "exampleEn": "This medical term is difficult to pronounce.",
+    "exampleAr": "يصعب نطق هذا المصطلح الطبي."
+  },
+  {
+    "id": "term-touch",
+    "term": "touch",
+    "pronunciation": "/tʌtʃ/",
+    "translation": "يلمس؛ اتصال",
+    "definitionEn": "To put a hand or another part of the body on something.",
+    "definitionAr": "يضع اليد أو جزءاً آخر من الجسم على شيء.",
+    "exampleEn": "Do not touch the hot surface.",
+    "exampleAr": "لا تلمس السطح الساخن."
+  },
+  {
+    "id": "term-town",
+    "term": "town",
+    "pronunciation": "/taʊn/",
+    "translation": "بلدة؛ مدينة صغيرة",
+    "definitionEn": "A place where people live that is larger than a village and smaller than a city.",
+    "definitionAr": "مكان يسكنه الناس، أكبر من القرية وأصغر من المدينة.",
+    "exampleEn": "They moved to a quiet town.",
+    "exampleAr": "انتقلوا إلى بلدة هادئة."
+  },
+  {
+    "id": "term-usual",
+    "term": "usual",
+    "pronunciation": "/ˈjuːʒuəl/",
+    "translation": "معتاد؛ مألوف",
+    "definitionEn": "Happening or done most of the time.",
+    "definitionAr": "يحدث أو يُفعل في معظم الأوقات.",
+    "exampleEn": "I took my usual route to school.",
+    "exampleAr": "سلكت طريقي المعتاد إلى المدرسة."
+  },
+  {
+    "id": "term-value",
+    "term": "value",
+    "pronunciation": "/ˈvæljuː/",
+    "translation": "قيمة؛ يقدّر",
+    "definitionEn": "The importance or worth of something; or the amount it is worth.",
+    "definitionAr": "أهمية الشيء أو قيمته؛ أو مقدار ما يساويه.",
+    "exampleEn": "Education has great value.",
+    "exampleAr": "للتعليم قيمة كبيرة."
+  },
+  {
+    "id": "term-view",
+    "term": "view",
+    "pronunciation": "/vjuː/",
+    "translation": "منظر؛ رأي؛ يشاهد",
+    "definitionEn": "What can be seen from a place; or an opinion.",
+    "definitionAr": "ما يمكن رؤيته من مكان؛ أو وجهة نظر.",
+    "exampleEn": "The room has a beautiful view.",
+    "exampleAr": "للغرفة منظر جميل."
+  },
+  {
+    "id": "term-voice",
+    "term": "voice",
+    "pronunciation": "/vɔɪs/",
+    "translation": "صوت؛ يعبر عن رأيه",
+    "definitionEn": "The sound produced when a person speaks or sings.",
+    "definitionAr": "الصوت الذي يصدر عندما يتحدث الشخص أو يغني.",
+    "exampleEn": "She has a clear voice.",
+    "exampleAr": "لديها صوت واضح."
+  },
+  {
+    "id": "term-wait",
+    "term": "wait",
+    "pronunciation": "/weɪt/",
+    "translation": "ينتظر",
+    "definitionEn": "To stay in one place until something happens.",
+    "definitionAr": "يبقى في مكان حتى يحدث شيء.",
+    "exampleEn": "Please wait outside the room.",
+    "exampleAr": "يرجى الانتظار خارج الغرفة."
+  },
+  {
+    "id": "term-walk",
+    "term": "walk",
+    "pronunciation": "/wɔːk/",
+    "translation": "يمشي؛ نزهة",
+    "definitionEn": "To move on foot at a regular pace.",
+    "definitionAr": "يتحرك على القدمين بوتيرة منتظمة.",
+    "exampleEn": "I walk to the library every day.",
+    "exampleAr": "أمشي إلى المكتبة كل يوم."
+  },
+  {
+    "id": "term-wear",
+    "term": "wear",
+    "pronunciation": "/wer/",
+    "translation": "يرتدي؛ يلبس",
+    "definitionEn": "To have clothing, shoes, or accessories on the body.",
+    "definitionAr": "يضع الملابس أو الأحذية أو الإكسسوارات على الجسم.",
+    "exampleEn": "Wear a clean coat in the laboratory.",
+    "exampleAr": "ارتدِ معطفاً نظيفاً في المختبر."
+  },
+  {
+    "id": "term-week",
+    "term": "week",
+    "pronunciation": "/wiːk/",
+    "translation": "أسبوع",
+    "definitionEn": "A period of seven days.",
+    "definitionAr": "فترة زمنية مدتها سبعة أيام.",
+    "exampleEn": "The exam is next week.",
+    "exampleAr": "الامتحان في الأسبوع القادم."
+  },
+  {
+    "id": "term-white",
+    "term": "white",
+    "pronunciation": "/waɪt/",
+    "translation": "أبيض",
+    "definitionEn": "Having the color of fresh snow or milk.",
+    "definitionAr": "له لون الثلج النقي أو الحليب.",
+    "exampleEn": "The walls are painted white.",
+    "exampleAr": "الجدران مطلية باللون الأبيض."
+  },
+  {
+    "id": "term-whole",
+    "term": "whole",
+    "pronunciation": "/hoʊl/",
+    "translation": "كامل؛ بأكمله",
+    "definitionEn": "Complete, with no part missing.",
+    "definitionAr": "تام، دون فقدان أي جزء.",
+    "exampleEn": "I read the whole chapter.",
+    "exampleAr": "قرأت الفصل بأكمله."
+  },
+  {
+    "id": "term-win",
+    "term": "win",
+    "pronunciation": "/wɪn/",
+    "translation": "يفوز؛ ينتصر",
+    "definitionEn": "To be successful in a competition or achieve victory.",
+    "definitionAr": "ينجح في منافسة أو يحقق النصر.",
+    "exampleEn": "Our team hopes to win the match.",
+    "exampleAr": "يأمل فريقنا الفوز بالمباراة."
+  },
+  {
+    "id": "term-without",
+    "term": "without",
+    "pronunciation": "/wɪˈðaʊt/",
+    "translation": "بدون؛ من دون",
+    "definitionEn": "Not having or using something.",
+    "definitionAr": "عدم امتلاك شيء أو استخدامه.",
+    "exampleEn": "I cannot work without my glasses.",
+    "exampleAr": "لا أستطيع العمل من دون نظارتي."
+  },
+  {
+    "id": "term-write",
+    "term": "write",
+    "pronunciation": "/raɪt/",
+    "translation": "يكتب",
+    "definitionEn": "To form words or symbols on a surface or digitally.",
+    "definitionAr": "يشكل كلمات أو رموزاً على سطح أو إلكترونياً.",
+    "exampleEn": "Write your answer in complete sentences.",
+    "exampleAr": "اكتب إجابتك في جمل كاملة."
+  },
+  {
+    "id": "term-young",
+    "term": "young",
+    "pronunciation": "/jʌŋ/",
+    "translation": "شاب؛ صغير السن",
+    "definitionEn": "Having lived or existed for only a short time.",
+    "definitionAr": "لم يعش أو يوجد إلا لفترة قصيرة.",
+    "exampleEn": "The young child asked many questions.",
+    "exampleAr": "طرح الطفل الصغير أسئلة كثيرة."
   }
 ]
