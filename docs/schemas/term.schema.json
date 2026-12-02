@@ -69,6 +69,49 @@
     "morphology": {
       "type": "object",
       "description": "Optional morphology metadata; imported terms remain valid even when a morphology annotation is incomplete."
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "Medical",
+        "General",
+        "Academic",
+        "Scientific",
+        "Unclassified",
+        "AI",
+        "Programming"
+      ],
+      "description": "Primary vocabulary domain. New generated records should use Medical, General, Academic, or Scientific. Unclassified is a temporary review state; AI and Programming are retained for backward compatibility."
+    },
+    "specialty": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 100,
+      "description": "Optional subcategory or specialty within category, e.g. Pathology, Pharmacology, Communication, Research."
+    },
+    "pos": {
+      "type": "string",
+      "enum": [
+        "noun",
+        "verb",
+        "adjective",
+        "adverb",
+        "preposition",
+        "conjunction",
+        "pronoun",
+        "determiner",
+        "interjection",
+        "abbreviation",
+        "phrase",
+        "other"
+      ],
+      "description": "Part of speech; independent of category and specialty."
+    },
+    "umdCode": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80,
+      "description": "Optional UMEDT classification code, when assigned by the authoritative taxonomy."
     }
   },
   "$defs": {
@@ -130,5 +173,6 @@
         }
       }
     }
-  }
+  },
+  "description": "Backward-compatible term schema with optional classification metadata. New cloud-generated terms should include category and pos; specialty and umdCode are optional."
 }
