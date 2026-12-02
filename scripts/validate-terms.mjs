@@ -20,7 +20,9 @@ const normalize = (value) => String(value || '')
 
 const termTokenPattern = /^[A-Za-z0-9\u00C0-\u024F\u0370-\u03FF()[\]{}.,'’+\-/]+$/;
 const required = ['id','term','translation','definitionEn','definitionAr','exampleEn','exampleAr'];
-const optional = ['pronunciation'];
+const optional = ['pronunciation', 'category', 'specialty', 'pos', 'umdCode'];
+const allowedCategories = new Set(['Medical', 'General', 'Academic', 'Scientific', 'Unclassified', 'AI', 'Programming']);
+const allowedPartsOfSpeech = new Set(['noun', 'verb', 'adjective', 'adverb', 'preposition', 'conjunction', 'pronoun', 'determiner', 'interjection', 'abbreviation', 'phrase', 'other']);
 const ids = new Set();
 const keys = new Map();
 const errors = [];
@@ -61,6 +63,21 @@ for (let i = 0; i < terms.length; i++) {
   }
   if (t.term && t.translation && normalize(t.term) === normalize(t.translation)) {
     errors.push(`${label}: English term and Arabic translation must not be identical`);
+  }
+  if (t.category !== undefined && !allowedCategories.has(t.category)) {
+    errors.push(`${label}: unsupported category ${t.category}`);
+  }
+  if (t.pos !== undefined && !allowedPartsOfSpeech.has(t.pos)) {
+    errors.push(`${label}: unsupported part of speech ${t.pos}`);
+  }
+  if ((t.category === undefined) !== (t.pos === undefined)) {
+    errors.push(`${label}: category and pos must either both be provided or both be omitted for legacy records`);
+  }
+  if (t.specialty !== undefined && (typeof t.specialty !== 'string' || !t.specialty.trim() || t.specialty.length > 100)) {
+    errors.push(`${label}: specialty must be a non-empty string of at most 100 characters`);
+  }
+  if (t.umdCode !== undefined && (typeof t.umdCode !== 'string' || !t.umdCode.trim() || t.umdCode.length > 80)) {
+    errors.push(`${label}: umdCode must be a non-empty string of at most 80 characters`);
   }
   const allowed = new Set([...required, ...optional, 'createdAt', 'updatedAt', 'morphology']);
   for (const key of Object.keys(t)) if (!allowed.has(key)) errors.push(`${label}: unsupported field ${key}`);
